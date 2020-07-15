@@ -14,7 +14,9 @@
   * Motor control
   * Stop and HiZ
   * Servo mode
-* Hardware
+* Technical information
+  * Compile the Arduino sketch
+  * Hardware
 
 ## 日本語
 * [[ホーム]]
@@ -31,4 +33,6 @@
   * [[モータ制御]]
   * [[停止・励磁解除]]
   * [[サーボモード]]
-* ハードウェア
+* 技術情報
+  * ハードウェア
+  * Arduinoスケッチのコンパイル
