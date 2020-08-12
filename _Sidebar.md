@@ -1,6 +1,6 @@
 ## English
 * [[home]]
-* Tutorial
+* [[Tutorial]]
 * Settings
 * Functions
 * OSC command reference
