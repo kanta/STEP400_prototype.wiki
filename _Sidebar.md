@@ -8,8 +8,8 @@
   * Motor driver settings
   * Alarm settings
   * Speed profile
-  * KVAL
-  * Homing
+  * KVAL and TVAL
+  * Homing and Limiting
   * Absolute position management
   * Motor control
   * Stop and HiZ
@@ -23,6 +23,11 @@
 * [[チュートリアル]]
 * [[接続と設定]]
 * 機能解説
+  * KVAL
+  * スピードプロファイルと動作の種類
+  * 原点復帰と座標管理
+  * 電圧制御と電流制御
+  * サーボモード
 * [[OSCコマンドリファレンス]]
   * [[設定・ユーティリティ]]
   * [[アラーム]]
