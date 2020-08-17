@@ -3,10 +3,9 @@
 * [[Tutorial]]
 * Settings
 * Functions
-  * KVAL
+  * Voltage mode and current mode
   * Speed profile and type of motor motions
   * Homing and absolute position management
-  * Voltage mode and current mode
   * Servo mode
 * OSC command reference
   * System settings
@@ -28,10 +27,9 @@
 * [[チュートリアル]]
 * [[接続と設定]]
 * 機能解説
-  * KVAL
+  * [[電圧制御と電流制御]]
   * [[スピードプロファイルとモータ動作の種類]]
   * 原点復帰と座標管理
-  * 電圧制御と電流制御
   * サーボモード
 * [[OSCコマンドリファレンス]]
   * [[設定・ユーティリティ]]
