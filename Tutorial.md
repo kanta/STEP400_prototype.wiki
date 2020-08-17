@@ -36,10 +36,4 @@ If `/setDestIp` is received without problems, you should get the following respo
 
 Now we're ready to exchange messages.
 
-# KVAL settings
-
-# Speed profiles
-
 # Get the motor running
-
-# Type of motions
