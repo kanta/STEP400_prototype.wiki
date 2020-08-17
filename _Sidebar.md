@@ -4,8 +4,7 @@
 * Settings
 * Functions
   * KVAL
-  * Type of motor motions
-  * Speed profile
+  * Speed profile and type of motor motions
   * Homing and absolute position management
   * Voltage mode and current mode
   * Servo mode
@@ -30,8 +29,7 @@
 * [[接続と設定]]
 * 機能解説
   * KVAL
-  * [[モータ動作の種類]]
-  * スピードプロファイル
+  * [[スピードプロファイルとモータ動作の種類]]
   * 原点復帰と座標管理
   * 電圧制御と電流制御
   * サーボモード
