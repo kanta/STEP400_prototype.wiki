@@ -1,5 +1,7 @@
 ## Boardの選択
-STEP400はArduino Zero互換です。Arduino IDEのBoards Manegerから、"Arduino SAMD Boards (32-bits ARM Cortex-M0+)" をインストールしてください。
+STEP400はArduino Zero互換です。Arduino IDEのBoard Manegerから、"Arduino SAMD Boards (32-bits ARM Cortex-M0+)" をインストールしてください。この手順は以下のページが参考になります。
+
+[Getting started with the Arduino Zero](https://www.arduino.cc/en/Guide/ArduinoZero)
 
 
 ## ライブラリのインストール
