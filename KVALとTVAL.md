@@ -1,4 +1,4 @@
-## ```/setKval (int)motorID (int)holdKVAL (int)runKVAL (int)accKVAL (int)setDecKVAL```
+### `/setKval (int)motorID (int)holdKVAL (int)runKVAL (int)accKVAL (int)setDecKVAL`
 - motorID: 1-4, 255
 - holdKVAL: 0-255
 - runKVAL: 0-255
@@ -9,17 +9,19 @@
 
 KVAL4種をまとめて設定します。
 
-## ```/getKval (int)motorID```
+### `/getKval (int)motorID`
 - motorID: 1-4, 255
 
 タイミング：常時
 
 KVAL4種をまとめて取得します。
-```
+
 返答:
+
+```
 /kval (int)motorID (int)holdKVAL (int)runKVAL (int)accKVAL (int)setDecKVAL
 ```
-## ```/setHoldKval (int)motorID (int)holdKVAL```
+### ###/setHoldKval (int)motorID (int)holdKVAL###
 - motorID: 1-4, 255
 - holdKVAL: 0-255
 
@@ -27,7 +29,7 @@ KVAL4種をまとめて取得します。
 
 停止時のKVALのみを設定します。
 
-## ```/setRunKval (int)motorID (int)runKVAL```
+### ###/setRunKval (int)motorID (int)runKVAL###
 - motorID: 1-4, 255
 - setRunKVAL: 0-255
 
@@ -35,7 +37,7 @@ KVAL4種をまとめて取得します。
 
 一定速運転時のKVALのみを設定します。
 
-## ```/setAccKval (int)motorID (int)accKVAL```
+### ###/setAccKval (int)motorID (int)accKVAL###
 - motorID: 1-4, 255
 - accKVAL: 0-255
 
@@ -43,7 +45,7 @@ KVAL4種をまとめて取得します。
 
 加速時のKVALのみを設定します。
 
-## ```/setDecKval (int)motorID (int)decKVAL```
+### ###/setDecKval (int)motorID (int)decKVAL###
 - motorID: 1-4, 255
 - decKVAL: 0-255
 
@@ -51,7 +53,7 @@ KVAL4種をまとめて取得します。
 
 減速時のKVALのみを設定します。
 
-## ```/setTval (int)motorID (int)holdTVAL (int)runTVAL (int)accTVAL (int)setDecTVAL```
+### ###/setTval (int)motorID (int)holdTVAL (int)runTVAL (int)accTVAL (int)setDecTVAL###
 - motorID: 1-4, 255
 - holdTVAL: 0-127
 - runTVAL: 0-127
@@ -71,17 +73,19 @@ STEP400では、TVALは以下のようになっています。
 | ... | ... |
 | 127 | 9,984mA |
 
-## ```/getTval (int)motorID```
+### ###/getTval (int)motorID###
 - motorID: 1-4, 255
 
 タイミング：常時
 
 TVAL4種をまとめて取得します。
-```
+
 返答:
+
+```
 /tval (int)motorID (int)holdTVAL (int)runTVAL (int)accTVAL (int)setDecTVAL
 ```
-## ```/setHoldTval (int)motorID (int)holdTVAL```
+### ###/setHoldTval (int)motorID (int)holdTVAL###
 - motorID: 1-4, 255
 - holdTVAL: 0-255
 
@@ -89,7 +93,7 @@ TVAL4種をまとめて取得します。
 
 停止時のTVALのみを設定します。
 
-## ```/setRunTval (int)motorID (int)runTVAL```
+### ###/setRunTval (int)motorID (int)runTVAL###
 - motorID: 1-4, 255
 - setRunTVAL: 0-255
 
@@ -97,7 +101,7 @@ TVAL4種をまとめて取得します。
 
 一定速運転時のTVALのみを設定します。
 
-## ```/setAccTval (int)motorID (int)accTVAL```
+### ###/setAccTval (int)motorID (int)accTVAL###
 - motorID: 1-4, 255
 - accTVAL: 0-255
 
@@ -105,7 +109,7 @@ TVAL4種をまとめて取得します。
 
 加速時のTVALのみを設定します。
 
-## ```/setDecTval (int)motorID (int)decTVAL```
+### ###/setDecTval (int)motorID (int)decTVAL###
 - motorID: 1-4, 255
 - decTVAL: 0-255
 
