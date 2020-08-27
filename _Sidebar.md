@@ -19,7 +19,6 @@
   * Stop and HiZ
   * Servo mode
 * Technical information
-  * Compile the Arduino sketch
   * Hardware
 
 ## 日本語
