@@ -25,5 +25,5 @@ Stepper driver chips are STMicroelectronics's [powerSTEP01](https://www.st.com/e
   * Stop and HiZ
   * Servo mode
 * Technical information
-  * Compile the Arduino sketch
   * Hardware
+  * Compile the Arduino sketch
