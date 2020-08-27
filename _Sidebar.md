@@ -20,6 +20,8 @@
   * Servo mode
 * Technical information
   * Hardware
+  * Compile the Arduino sketch
+
 
 ## 日本語
 * [[ホーム]]
