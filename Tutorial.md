@@ -61,7 +61,9 @@ Let's send a command to run the motor. `/run (int)motorID (float)speed` command 
 
 For example, to make one revolution in one second for a motor connected to connector number 1, the OSC message would look like this;
 
-```/run 1 200.```
+```
+/run 1 200.
+```
 
 Does it work? If something is wrong with the motor and you want to stop it, specify `0.0` for `speed` or send a message `/hardHiZ 255` to stop all motors.
 
@@ -82,7 +84,9 @@ KVAL is structured into four types as follows.
 Let's adjust KVAL_RUN while rotating the motor at a constant speed.
 Send this message to rotate the motor.
 
-```/run 1 200.```
+```
+/run 1 200.
+```
 
 Although you can set only KVAL_RUN with the command `/setRunKval`, we will use the following message which can be set four KVALs at a time.
 
@@ -92,11 +96,15 @@ Although you can set only KVAL_RUN with the command `/setRunKval`, we will use t
 
 `motorID` is `1-4, 255` as same as `/run`, and KVAL is 0-255 for all. Let's set KVAL to `0` for stopping, and gradually increase the value for acceleration and deceleration to the same value as KVAL for constant speed.
 
-```/setKval 1 0 24 24 24```
+```
+/setKval 1 0 24 24 24
+```
 
 This message specify the first motor KVAL as 0 for holding, rest of it are 24 (approximately 9% of the power supply voltage). Gradually increase the numbers as follows, and somewhere along the line the motor will begin to turn quietly.
 
-```/setKval 1 0 32 32 32```
+```
+/setKval 1 0 32 32 32
+```
 
 As you increase KVAL, the torque will increase, but the motor will generate more heat and the vibration will increase again, so adjust it to suit the load.
 
