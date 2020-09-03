@@ -17,49 +17,49 @@ Response:
 - `isNewDestIp` : Indicates if `destIp` has been changed. 1 if it has been changed, or 0 if the same address has already been set.
 
 ### `/enableBusyReport (int)motorID (bool)enable`
-タイミング：常時
+Timing : Always
 
-指定したモータのBUSY状態に変化があったら自動で下記のメッセージを送信します。
+The following message is sent automatically when there is a change in the BUSY status of the specified motor.
 
 ```
 /busy (int)motorID (bool)state
 ```
 
-- `motorID` : モータのID (1-4)
-- `state` : BUSYになった場合は1, BUSYでなくなった場合は0
+- `motorID` : Motor ID (1-4)
+- `state` : 1 in case of a BUSY, 0 in case of no longer being a BUSY.
 
 ### `/enableHizReport (int)motorID (bool)enable`
-タイミング：常時
+Timing : Always
 
-指定したモータのHiZ（ハイインピーダンス）状態に変化があったら自動で下記のメッセージを送信します。
+The following message is sent automatically when there is a change in the HiZ (high impedance) state of the specified motor.
 
 ```
 /HiZ (int)motorID (bool)state
 ```
 
-- `motorID` : モータのID (1-4)
-- `state` : HiZ状態になった場合は1, HiZ状態でなくなった場合は0
+- `motorID` : Motor ID (1-4)
+- `state` : 1 in case of HiZ state, 0 in case of not HiZ state.
 
 ### `/enableMotorStatusReport (int)motorID (bool)enable`
-タイミング：常時
+Timing : Always
 
-指定したモータの動作状態(motorStatus)に変化があったら自動で下記のメッセージを送信します。
+The following messages are sent automatically when there is a change in the operating status (motorStatus) of the specified motor.
 
 ```
 /motorStatus (int)motorID (int)motorStatus
 ```
 
-- `motorID` : モータのID (1-4)
+- `motorID` : Motor ID (1-4)
 - `motorStatus` : 0-3
 
-| motorStatus | Motor status |
+| MOT_STATUS | Motor status |
 | --- | --- |
-| 0 | モータ停止 |
-| 1 | 加速中 |
-| 2 | 減速中 |
-| 3 | 一定速運転中 |
+| 0 | Stopped |
+| 1 | Acceleration |
+| 2 | Deceleration |
+| 3 | Constant speed |
 
-## モータドライバの設定
+## Motor Driver Settings
 ### `/setMicrostepMode (int)motorID (int)STEP_SEL`
 - `motorID` : 1-4, 255
 - `STEP_SEL` : 0-7
