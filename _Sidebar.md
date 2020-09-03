@@ -8,8 +8,7 @@
   * Homing and absolute position management
   * Servo mode
 * OSC command reference
-  * System settings
-  * Motor driver settings
+  * System settings and utilities
   * Alarm settings
   * Speed profile
   * KVAL and TVAL
