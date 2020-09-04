@@ -14,7 +14,7 @@ Set the four KVALs together.
 
 Timing: Always
 
-Get four KVALs together.
+Get the four KVALs together.
 
 Response:
 
@@ -35,7 +35,7 @@ Set only KVAL when stopped.
 
 Timing: Always
 
-Set only KVAL for constant speed operation.
+Set only KVAL in constant speed operation.
 
 ### `/setAccKval (int)motorID (int)accKVAL`
 - `motorID` : 1-4, 255
@@ -43,7 +43,7 @@ Set only KVAL for constant speed operation.
 
 Timing: Always
 
-Set only KVAL for acceleration.
+Set only KVAL during acceleration.
 
 ### `/setDecKval (int)motorID (int)decKVAL`
 - `motorID` : 1-4, 255
@@ -51,7 +51,7 @@ Set only KVAL for acceleration.
 
 Timing: Always
 
-Set only KVAL for deceleration.
+Set only KVAL during deceleration.
 
 ### `/setTval (int)motorID (int)holdTVAL (int)runTVAL (int)accTVAL (int)setDecTVAL`
 - `motorID` : 1-4, 255
@@ -78,9 +78,9 @@ In STEP 400, the TVAL is as follows.
 
 Timing: Always
 
-Get all four TVAL types together.
+Get the four TVAL types together.
 
-返答:
+Response:
 
 ```
 /tval (int)motorID (int)holdTVAL (int)runTVAL (int)accTVAL (int)setDecTVAL
@@ -89,30 +89,30 @@ Get all four TVAL types together.
 - `motorID` : 1-4, 255
 - `holdTVAL` : 0-255
 
-タイミング：常時
+Timing: Always
 
-停止時のTVALのみを設定します。
+Set only TVAL when stopped.
 
 ### `/setRunTval (int)motorID (int)runTVAL`
 - `motorID` : 1-4, 255
 - `setRunTVAL` : 0-255
 
-タイミング：常時
+Timing: Always
 
-一定速運転時のTVALのみを設定します。
+Set only TVAL in constant speed operation.
 
 ### `/setAccTval (int)motorID (int)accTVAL`
 - `motorID` : 1-4, 255
 - `accTVAL` : 0-255
 
-タイミング：常時
+Timing: Always
 
-加速時のTVALのみを設定します。
+Set only TVAL during acceleration.
 
 ### `/setDecTval (int)motorID (int)decTVAL`
 - `motorID` : 1-4, 255
 - `decTVAL` : 0-255
 
-タイミング：常時
+Timing: Always
 
-減速時のTVALのみを設定します。
+Set only TVAL during deceleration.
