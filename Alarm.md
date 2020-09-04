@@ -1,55 +1,55 @@
 ### `/enableUvloReport (int)motorID (bool)enable`
-タイミング：常時
+Timing : Always
 
-指定したモータドライバで UVLO (Undervoltage Lockout) が発生した際に下記のメッセージを送信します。
+The following messages are sent when UVLO (Undervoltage Lockout) occurs in the specified motor driver.
 
 ```
 /uvlo (int)motorID
 ```
 
-- `motorID` : モータのID (1-4)
+- `motorID` : Motor ID (1-4)
 
-UVLOはモータドライバへ供給されている電圧が9.2Vを下回ったら通知の有無にかかわらず発生します。この状態ではモータを動かすことはできません。供給電圧が10.4Vを上回ったら解除されます。
+UVLO occurs when the voltage supplied to the motor driver falls below 9.2 V, with or without notification. In this state, the motor cannot be operated. It will be reset when the supply voltage is above 10.4V.
 
 ### `/enableThermalStatusReport (int)motorID (bool)enable`
-タイミング：常時
+Timing : Always
 
-指定したモータドライバの温度状態(thermalStatus)に変化があったら自動で下記のメッセージを送信します。
+The following message is sent automatically when there is a change in the temperature status (thermalStatus) of the specified motor driver.
 
 ```
 /thermalStatus (int)motorID (int)thermalStatus
 ```
-- `motorID` : モータのID (1-4)
+- `motorID` : Motor ID (1-4)
 - `thermalStatus` : 0-3
 
-| thermalStatus | Thermal status | 発生条件 | 解除条件 |
+| TH_STATUS | Thermal status | Set condition | Release condition |
 | --- | --- | --- | --- |
-| 0 | 通常 | - | - |
+| 0 | Normal | - | - |
 | 1 | Warning | 135℃ | 125℃ |
 | 2 | Bridge shutdown | 155℃ | 145℃ |
 | 3 | Device shutdown | 170℃ | 130℃ |
 
-Bridge shutdown, Device shutdown 状態では、通知の有無にかかわらずモータはHiZ状態になります。
+In the Bridge shutdown and Device shutdown states, the motor goes into the High Z state with or without notification.
 
 ### `/enableOverCurrentReport (int)motorID (bool)enable`
-タイミング：常時
+Timing : Always
 
-指定したモータドライバが過電流状態(OCD, Over Current Detection)になったら下記のメッセージを送信します。
+The following messages are sent when the specified motor driver goes into an overcurrent state (OCD, Over Current Detection).
 
 ```
 /overCurrent (int)motorID
 ```
 - `motorID` : モータのID (1-4)
 
-過電流状態になった場合は、通知の有無にかかわらず自動でHiZ状態になります。閾値は`/setOverCurrentThreshold`で設定できます。
+When an overcurrent state is reached, the device automatically enters the High Z state regardless of whether notification is given. The threshold can be set with `/setOverCurrentThreshold`.
 
 ### `/setOverCurrentThreshold (int)motorID (int)OCD_TH`
-タイミング：常時
+Timing : Always
 
 - `motorID` : 1-4, 255
 - `OCD_TH` : 0-31
 
-過電流の閾値を設定します。閾値は下記のようになっていて、312.5mAから10Aまで、312.5mA刻みで設定します。
+Set the overcurrent threshold. The thresholds are as follows: 312.5 mA to 10 A in increments of 312.5 mA.
 
 | OCD_TH | Overcurrent detection threshold |
 | --- | --- |
@@ -59,41 +59,40 @@ Bridge shutdown, Device shutdown 状態では、通知の有無にかかわら�
 | 30 | 9.6875A |
 | 31 | 10A |
 
-下記の`/getOverCurrentThreshold`と同じ返答があり、実際の設定値を確認できます。
+You will get the same response as the following `/getOverCurrentThreshold` to see the actual value.
 
 ### `/getOverCurrentThreshold (int)motorID`
-タイミング：常時
+Timing : Always
 
-過電流の閾値を取得します。
+Get the threshold of overcurrent.
 
-返答:
+Response :
 
 ```
 /overCurrentThreshold (int)motorID (float)overCurrentThreshold
 ```
-- `overCurrentThreshold`: 閾値をmA単位であらわしたものです。
+- `overCurrentThreshold`: thresholds in mA.
 
 ### `/enableStallReport (int)motorID (bool)enable`
-タイミング：常時
+Timing : Always
 
-指定したモータドライバでストール（脱調）が検出された場合、自動で下記のメッセージを送信します。
+When a stall is detected by the specified motor driver, the following message is sent automatically.
 
 ```
 /stall (int)motorID
 ```
 
-- `motorID` : モータのID (1-4)
+- `motorID` : Motor ID (1-4)
 
-閾値は`/setStallThreshold`で設定できます。
+The threshold can be set by `/setStallThreshold`.
 
 ### `/setStallThreshold (int)motorID (int)STALL_TH`
 - `motorID` : 1-4, 255
 - `STALL_TH` : 0-31
 
-タイミング：常時
+Timing : Always
 
-ストール検出の閾値を設定します。
-閾値は下記のようになっていて、312.5mAから10Aまで、312.5mA刻みで設定します。
+Set the threshold for stall detection. The thresholds are as follows: 312.5mA to 10A in increments of 312.5mA.
 
 | STALL_TH | Stall detection threshold |
 | --- | --- |
@@ -103,16 +102,16 @@ Bridge shutdown, Device shutdown 状態では、通知の有無にかかわら�
 | 30| 9.6875A |
 | 31 | 10A |
 
-下記の`/getStallThreshold`と同じ返答があり、実際の設定値を確認できます。
+You will get the same response as the following `/getStallThreshold` to see the actual value.
 
 ### `/getStallThreshold (int)motorID`
-タイミング：常時
+Timing : Always
 
-ストール検出の閾値を取得します。
+Get the stall detection threshold.
 
-返答:
+Response :
 
 ```
 /stallThreshold (int)motorID (float)stallThreshold
 ```
-- `stallThreshold` : 閾値をmA単位であらわしたものです。
+- `stallThreshold`: thresholds in mA.
