@@ -34,11 +34,11 @@ Response:
 
 Timing: Always
 
-Set the target position in servo mode.
+Sets the target position in servo mode.
 
 ### `/setTargetPositionList (int)position1 (int)position2 (int)position3 (int)position4`
 - `position[1-4]` : -2,097,152 - 2,097,151
 
 Timing: Always
 
-Set the target positions of the servo mode for all 4 axes at once.
+Sets the target positions of the servo mode for all 4 axes at once.
