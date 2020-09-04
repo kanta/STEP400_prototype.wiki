@@ -7,7 +7,7 @@
 
 Timing: Always
 
-Set the four KVALs together.
+Sets the four KVALs together.
 
 ### `/getKval (int)motorID`
 - `motorID` : 1-4, 255
@@ -27,7 +27,7 @@ Response:
 
 Timing: Always
 
-Set only KVAL when stopped.
+Sets only KVAL when stopped.
 
 ### `/setRunKval (int)motorID (int)runKVAL`
 - `motorID` : 1-4, 255
@@ -35,7 +35,7 @@ Set only KVAL when stopped.
 
 Timing: Always
 
-Set only KVAL in constant speed operation.
+Sets only KVAL in constant speed operation.
 
 ### `/setAccKval (int)motorID (int)accKVAL`
 - `motorID` : 1-4, 255
@@ -43,7 +43,7 @@ Set only KVAL in constant speed operation.
 
 Timing: Always
 
-Set only KVAL during acceleration.
+Sets only KVAL during acceleration.
 
 ### `/setDecKval (int)motorID (int)decKVAL`
 - `motorID` : 1-4, 255
@@ -51,7 +51,7 @@ Set only KVAL during acceleration.
 
 Timing: Always
 
-Set only KVAL during deceleration.
+Sets only KVAL during deceleration.
 
 ### `/setTval (int)motorID (int)holdTVAL (int)runTVAL (int)accTVAL (int)setDecTVAL`
 - `motorID` : 1-4, 255
@@ -62,7 +62,7 @@ Set only KVAL during deceleration.
 
 Timing: Always
 
-Set the four TVALs together.
+Sets the four TVALs together.
 
 In STEP 400, the TVAL is as follows.
 
@@ -91,7 +91,7 @@ Response:
 
 Timing: Always
 
-Set only TVAL when stopped.
+Sets only TVAL when stopped.
 
 ### `/setRunTval (int)motorID (int)runTVAL`
 - `motorID` : 1-4, 255
@@ -99,7 +99,7 @@ Set only TVAL when stopped.
 
 Timing: Always
 
-Set only TVAL in constant speed operation.
+Sets only TVAL in constant speed operation.
 
 ### `/setAccTval (int)motorID (int)accTVAL`
 - `motorID` : 1-4, 255
@@ -107,7 +107,7 @@ Set only TVAL in constant speed operation.
 
 Timing: Always
 
-Set only TVAL during acceleration.
+Sets only TVAL during acceleration.
 
 ### `/setDecTval (int)motorID (int)decTVAL`
 - `motorID` : 1-4, 255
@@ -115,4 +115,4 @@ Set only TVAL during acceleration.
 
 Timing: Always
 
-Set only TVAL during deceleration.
+Sets only TVAL during deceleration.
