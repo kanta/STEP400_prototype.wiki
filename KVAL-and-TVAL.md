@@ -5,18 +5,18 @@
 - `accKVAL` : 0-255
 - `setDecKVAL` : 0-255
 
-タイミング：常時
+Timing: Always
 
-KVAL4種をまとめて設定します。
+Set the four KVALs together.
 
 ### `/getKval (int)motorID`
 - `motorID` : 1-4, 255
 
-タイミング：常時
+Timing: Always
 
-KVAL4種をまとめて取得します。
+Get four KVALs together.
 
-返答:
+Response:
 
 ```
 /kval (int)motorID (int)holdKVAL (int)runKVAL (int)accKVAL (int)setDecKVAL
@@ -25,33 +25,33 @@ KVAL4種をまとめて取得します。
 - `motorID` : 1-4, 255
 - `holdKVAL` : 0-255
 
-タイミング：常時
+Timing: Always
 
-停止時のKVALのみを設定します。
+Set only KVAL when stopped.
 
 ### `/setRunKval (int)motorID (int)runKVAL`
 - `motorID` : 1-4, 255
 - `setRunKVAL` : 0-255
 
-タイミング：常時
+Timing: Always
 
-一定速運転時のKVALのみを設定します。
+Set only KVAL for constant speed operation.
 
 ### `/setAccKval (int)motorID (int)accKVAL`
 - `motorID` : 1-4, 255
 - `accKVAL` : 0-255
 
-タイミング：常時
+Timing: Always
 
-加速時のKVALのみを設定します。
+Set only KVAL for acceleration.
 
 ### `/setDecKval (int)motorID (int)decKVAL`
 - `motorID` : 1-4, 255
 - `decKVAL` : 0-255
 
-タイミング：常時
+Timing: Always
 
-減速時のKVALのみを設定します。
+Set only TVAL for deceleration.
 
 ### `/setTval (int)motorID (int)holdTVAL (int)runTVAL (int)accTVAL (int)setDecTVAL`
 - `motorID` : 1-4, 255
@@ -60,13 +60,13 @@ KVAL4種をまとめて取得します。
 - `accTVAL` : 0-127
 - `setDecTVAL` : 0-127
 
-タイミング：常時
+Timing: Always
 
-TVAL4種をまとめて設定します。
+Set the four TVALs together.
 
-STEP400では、TVALは以下のようになっています。
+In STEP 400, the TVAL is as follows.
 
-| TVAL | 設定値[mA] |
+| TVAL | Setting value[mA] |
 | --- | --- |
 | 0 | 78mA |
 | 1 | 156mA |
@@ -76,9 +76,9 @@ STEP400では、TVALは以下のようになっています。
 ### `/getTval (int)motorID`
 - `motorID` : 1-4, 255
 
-タイミング：常時
+Timing: Always
 
-TVAL4種をまとめて取得します。
+Get all four TVAL types together.
 
 返答:
 
