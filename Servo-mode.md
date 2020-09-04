@@ -2,44 +2,43 @@
 - `motorID` : 1-4, 255
 - `enable` : 0-1
 
-タイミング：常時
+Timing : Always
 
-サーボモード（位置追従モード）をオンオフします。急に動き出すことを避けるため、有効になった瞬間の現在位置が目標位置にセットされます。
+Turns on/off the servo mode (position tracking mode). To avoid sudden movement, the current position at the moment of activation is set to the target position.
 
-このモードで動作している間は、`/run`や`/goTo` など他のモータ制御コマンドを送ることはできません。
+It is not possible to send other motor control commands such as `/run` or `/goTo` while operating in this mode.
 
 ### `/setServoParam (int)motorID (float)kP (float)kI (float)kD`
 - `motorID` : 1-4, 255
-- `kP` : 比例制御ゲイン
-- `kI` : 積分制御ゲイン
-- `kD` : 微分制御ゲイン
+- `kP` : Proportional control gain
+- `kI` : Integral control gain
+- `kD` : Differential control gain
 
-タイミング：常時
+Timing : Always
 
-PID制御のゲインを調整します。
+Adjusts the PID control gain.
 ### `/getServoParam (int)motorID`
 - `motorID` : 1-4, 255
 
-タイミング：常時
+Timing : Always
 
-返答:
+Response :
 
 ```
 /servoParam (int)motorID (float)kP (float)kI (float)kD
 ```
 
-
 ### `/setTargetPosition (int)motorID (int)position`
 - `motorID` : 1-4, 255
 - `position` : -2,097,152 - 2,097,151
 
-タイミング：常時
+Timing : Always
 
-サーボモードの目標位置を設定します。
+Set the target position in servo mode.
 
 ### `/setTargetPositionList (int)position1 (int)position2 (int)position3 (int)position4`
 - `position[1-4]` : -2,097,152 - 2,097,151
 
-タイミング：常時
+Timing : Always
 
-サーボモードの目標位置を4軸分まとめて設定します。
+Set the target positions of the servo mode for all 4 axes at once.
