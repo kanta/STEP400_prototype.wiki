@@ -4,7 +4,7 @@
 
 Timing: Always
 
-Set the maximum speed of the speed profile.
+Sets the maximum speed of the speed profile.
 
 ### `/setAcc (int)motorID (float)acc`
 - `motorID` : 1-4, 255
@@ -12,7 +12,7 @@ Set the maximum speed of the speed profile.
 
 Timing: when the motor is stopped
 
-Set the acceleration of the speed profile.
+Sets the acceleration of the speed profile.
 
 ### `/setDec (int)motorID (float)dec`
 - `motorID` : 1-4, 255
@@ -20,7 +20,7 @@ Set the acceleration of the speed profile.
 
 Timing: when the motor is stopped
 
-Set the deceleration of the speed profile.
+Sets the deceleration of the speed profile.
 
 ### `/setSpeedProfile (int)motorID (float)acc (float)dec (float)maxSpeed`
 - `motorID` : 1-4, 255
@@ -30,14 +30,14 @@ Set the deceleration of the speed profile.
 
 Timing: when the motor is stopped
 
-Set the acc, dec, and maxSpeed of the speed profile together.
+Sets the acc, dec, and maxSpeed of the speed profile together.
 
 ### `/getSpeedProfile (int)motorID`
 - `motorID` : 1-4, 255
 
 Timing: Always
 
-Get the acc, dec, and maxSpeed of the speed profile together.
+Gets the acc, dec, and maxSpeed of the speed profile together.
 
 Response:
 
@@ -51,4 +51,4 @@ Response:
 
 Timing: Always
 
-Set the threshold at which the microstepping mode automatically switches to full-step mode.
+Sets the threshold at which the microstepping mode automatically switches to full-step mode.
