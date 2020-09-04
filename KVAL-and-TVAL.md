@@ -51,7 +51,7 @@ Set only KVAL for acceleration.
 
 Timing: Always
 
-Set only TVAL for deceleration.
+Set only KVAL for deceleration.
 
 ### `/setTval (int)motorID (int)holdTVAL (int)runTVAL (int)accTVAL (int)setDecTVAL`
 - `motorID` : 1-4, 255
