@@ -107,7 +107,7 @@ You will get the same response as the following `/getStallThreshold` to see the 
 ### `/getStallThreshold (int)motorID`
 Timing: Always
 
-Get the stall detection threshold.
+Gets the stall detection threshold.
 
 Response:
 
