@@ -1,5 +1,5 @@
 ### `/enableUvloReport (int)motorID (bool)enable`
-Timing : Always
+Timing: Always
 
 The following messages are sent when UVLO (Undervoltage Lockout) occurs in the specified motor driver.
 
@@ -12,7 +12,7 @@ The following messages are sent when UVLO (Undervoltage Lockout) occurs in the s
 UVLO occurs when the voltage supplied to the motor driver falls below 9.2 V, with or without notification. In this state, the motor cannot be operated. It will be reset when the supply voltage is above 10.4V.
 
 ### `/enableThermalStatusReport (int)motorID (bool)enable`
-Timing : Always
+Timing: Always
 
 The following message is sent automatically when there is a change in the temperature status (thermalStatus) of the specified motor driver.
 
@@ -32,7 +32,7 @@ The following message is sent automatically when there is a change in the temper
 In the Bridge shutdown and Device shutdown states, the motor goes into the High Z state with or without notification.
 
 ### `/enableOverCurrentReport (int)motorID (bool)enable`
-Timing : Always
+Timing: Always
 
 The following messages are sent when the specified motor driver goes into an overcurrent state (OCD, Over Current Detection).
 
@@ -44,7 +44,7 @@ The following messages are sent when the specified motor driver goes into an ove
 When an overcurrent state is reached, the device automatically enters the High Z state regardless of whether notification is given. The threshold can be set with `/setOverCurrentThreshold`.
 
 ### `/setOverCurrentThreshold (int)motorID (int)OCD_TH`
-Timing : Always
+Timing: Always
 
 - `motorID` : 1-4, 255
 - `OCD_TH` : 0-31
@@ -62,11 +62,11 @@ Set the overcurrent threshold. The thresholds are as follows: 312.5 mA to 10 A i
 You will get the same response as the following `/getOverCurrentThreshold` to see the actual value.
 
 ### `/getOverCurrentThreshold (int)motorID`
-Timing : Always
+Timing: Always
 
 Get the threshold of overcurrent.
 
-Response :
+Response:
 
 ```
 /overCurrentThreshold (int)motorID (float)overCurrentThreshold
@@ -90,7 +90,7 @@ The threshold can be set by `/setStallThreshold`.
 - `motorID` : 1-4, 255
 - `STALL_TH` : 0-31
 
-Timing : Always
+Timing: Always
 
 Set the threshold for stall detection. The thresholds are as follows: 312.5mA to 10A in increments of 312.5mA.
 
@@ -105,11 +105,11 @@ Set the threshold for stall detection. The thresholds are as follows: 312.5mA to
 You will get the same response as the following `/getStallThreshold` to see the actual value.
 
 ### `/getStallThreshold (int)motorID`
-Timing : Always
+Timing: Always
 
 Get the stall detection threshold.
 
-Response :
+Response:
 
 ```
 /stallThreshold (int)motorID (float)stallThreshold
