@@ -39,7 +39,7 @@ The following messages are sent when the specified motor driver goes into an ove
 ```
 /overCurrent (int)motorID
 ```
-- `motorID` : モータのID (1-4)
+- `motorID` : Motor ID (1-4)
 
 When an overcurrent state is reached, the device automatically enters the High Z state regardless of whether notification is given. The threshold can be set with `/setOverCurrentThreshold`.
 
@@ -49,7 +49,7 @@ Timing: Always
 - `motorID` : 1-4, 255
 - `OCD_TH` : 0-31
 
-Set the overcurrent threshold. The thresholds are as follows: 312.5 mA to 10 A in increments of 312.5 mA.
+Sets the overcurrent threshold. The thresholds are as follows: 312.5 mA to 10 A in increments of 312.5 mA.
 
 | OCD_TH | Overcurrent detection threshold |
 | --- | --- |
@@ -74,7 +74,7 @@ Response:
 - `overCurrentThreshold`: thresholds in mA.
 
 ### `/enableStallReport (int)motorID (bool)enable`
-Timing : Always
+Timing: Always
 
 When a stall is detected by the specified motor driver, the following message is sent automatically.
 
@@ -92,7 +92,7 @@ The threshold can be set by `/setStallThreshold`.
 
 Timing: Always
 
-Set the threshold for stall detection. The thresholds are as follows: 312.5mA to 10A in increments of 312.5mA.
+Sets the threshold for stall detection. The thresholds are as follows: 312.5mA to 10A in increments of 312.5mA.
 
 | STALL_TH | Stall detection threshold |
 | --- | --- |
