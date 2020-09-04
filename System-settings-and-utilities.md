@@ -2,7 +2,7 @@
 ### `/setDestIp`
 Timing: Always
 
-Set the destination IP address (`destIp`) to where should STEP400 send messages reply to query or report internal state changes, etc.
+Sets the destination IP address (`destIp`) to where should STEP400 send messages reply to query or report internal state changes, etc.
 The IP address where this message was sent sets to `destIp`.
 
 Also, until `destIp` is set, no OSC messages will be sent from STEP400, so send this command first.
@@ -88,7 +88,7 @@ In the constant-current control mode (current mode), only full-step to 1/16 micr
 
 Timing: Always
 
-Get the mode of microstepping. See `/setMicrostepMode` for STEP_SEL.
+Gets the mode of microstepping. See `/setMicrostepMode` for STEP_SEL.
 
 Response:
 
@@ -120,7 +120,7 @@ Response:
 
 Timing: Always
 
-Get the STATUS of the motor driver (PowerSTEP01). The STATUS includes the status of the motor, alarms and switches.
+Gets the STATUS of the motor driver (PowerSTEP01). The STATUS includes the status of the motor, alarms and switches.
 
 Response:
 
