@@ -2,15 +2,16 @@
 - `motorID` : 1-4, 255
 - `maxSpeed` : 15.25 - 15610 [step/s]
 
-タイミング：常時
+Timing: Always
 
-スピードプロファイルの最大速さを設定します。
+Set the maximum speed of the speed profile.
 
 ### `/setAcc (int)motorID (float)acc`
 - `motorID` : 1-4, 255
 - `acc` : 14.55 - 59590 [step/s/s]
 
 タイミング：モータ停止時
+Timing: when the motor is stopped
 
 スピードプロファイルの加速度を設定します。
 
