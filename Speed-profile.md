@@ -10,19 +10,17 @@ Set the maximum speed of the speed profile.
 - `motorID` : 1-4, 255
 - `acc` : 14.55 - 59590 [step/s/s]
 
-タイミング：モータ停止時
 Timing: when the motor is stopped
 
-スピードプロファイルの加速度を設定します。
+Set the acceleration of the speed profile.
 
 ### `/setDec (int)motorID (float)dec`
 - `motorID` : 1-4, 255
 - `dec` : 14.55 - 59590 [step/s/s]
 
-タイミング：モータ停止時
+Timing: when the motor is stopped
 
-スピードプロファイルの減速度 (deceleration) を設定します。
-
+Set the deceleration of the speed profile.
 
 ### `/setSpeedProfile (int)motorID (float)acc (float)dec (float)maxSpeed`
 - `motorID` : 1-4, 255
@@ -30,19 +28,18 @@ Timing: when the motor is stopped
 - `dec` : 14.55 - 59590 [step/s/s]
 - `maxSpeed` : 15.25 - 15610 [step/s]
 
-タイミング：モータ停止時
+Timing: when the motor is stopped
 
-スピードプロファイルのacc, dec, maxSpeedをまとめて設定します。
-
+Set the acc, dec, and maxSpeed of the speed profile together.
 
 ### `/getSpeedProfile (int)motorID`
 - `motorID` : 1-4, 255
 
-タイミング：常時
+Timing: Always
 
-スピードプロファイルのacc, dec, maxSpeedをまとめて取得します。
+Get the acc, dec, and maxSpeed of the speed profile together.
 
-返答:
+Response:
 
 `
 /speedProfile (int)motorID (float)acc (float)dec (float)maxSpeed
@@ -52,6 +49,6 @@ Timing: when the motor is stopped
 - `motorID` : 1-4, 255
 - `fullstepSpeed` : 7.63-15625 [step/s]
 
-タイミング：常時
+Timing: Always
 
-マイクロステッピングモードが自動でフルステップモードに切り替わる閾値を設定します。
+Set the threshold at which the microstepping mode automatically switches to full-step mode.
