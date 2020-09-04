@@ -31,14 +31,14 @@ The following message is sent automatically when there is a change in the BUSY s
 ### `/enableHizReport (int)motorID (bool)enable`
 Timing : Always
 
-The following message is sent automatically when there is a change in the HiZ (high impedance) state of the specified motor.
+The following message is sent automatically when there is a change in the High Z (high impedance) state of the specified motor.
 
 ```
 /HiZ (int)motorID (bool)state
 ```
 
 - `motorID` : Motor ID (1-4)
-- `state` : 1 in case of HiZ state, 0 in case of not HiZ state.
+- `state` : 1 in case of High Z state, 0 in case of not High Z state.
 
 ### `/enableMotorStatusReport (int)motorID (bool)enable`
 Timing : Always
@@ -64,9 +64,9 @@ The following messages are sent automatically when there is a change in the oper
 - `motorID` : 1-4, 255
 - `STEP_SEL` : 0-7
 
-タイミング：HiZ状態
+Timing : High Z state
 
-マイクロステッピングのモードを切り替えます。
+Switches the micro stepping mode.
 
 | STEP_SEL | Micro stepping mode |
 | --- | --- |
@@ -79,18 +79,18 @@ The following messages are sent automatically when there is a change in the oper
 | 6 | 1/64 microstep |
 | 7 | 1/128 microstep |
 
-初期状態では1/128マイクロステップモードになっています。
+Initially, it is set to 1/128 microstep mode.
 
-定電流制御モード (current mode) では、Full-stepから1/16 microstepまでしか使えません。
+In the constant-current control mode (current mode), only full-step to 1/16 microstep is available.
 
 ### `/getMicrostepMode (int)motorID`
 - `motorID` : 1-4, 255
 
-タイミング：常時
+Timing : Always
 
-マイクロステッピングのモードを取得します。STEP_SELについては`/setMicrostepMode`の項目を参照してください。
+Get the mode of microstepping. See `/setMicrostepMode` for STEP_SEL.
 
-返答: 
+Response:
 
 ```
 /microstepMode (int)motorID (int)STEP_SEL
@@ -100,16 +100,16 @@ The following messages are sent automatically when there is a change in the oper
 - `motorID` : 1-4, 255
 - `lowSpeedOptimizationThreshold` : 0.0 - 976.3 [step/s]
 
-タイミング：モータ停止時 
+Timing: when the motor is stopped 
 
-下記の`/getLowSpeedOptimizeThreshold`と同じ返答があります。
+It has the same response as the following `getLowSpeedOptimizeThreshold`.
 
 ### `/getLowSpeedOptimizeThreshold (int)motorID`
 - `motorID` : 1-4, 255
 
-タイミング：常時
+Timing : Always
 
-返答:
+Response:
 
 ```
 /lowSpeedOptimizeThreshold (int)motorID (float)lowSpeedOptimizeThreshold
@@ -118,14 +118,14 @@ The following messages are sent automatically when there is a change in the oper
 ### `/getStatus (int)motorID`
 - `motorID` : 1-4, 255
 
-タイミング：常時
+Timing : Always
 
-モータドライバ(PowerSTEP01)のステータスを取得します。ステータスにはモータやアラーム、スイッチの状態などが含まれます。
+Get the STATUS of the motor driver (PowerSTEP01). The STATUS includes the status of the motor, alarms and switches.
 
-返答:
+Response:
 
 ```
 /status (int)motorID (int)status
 ```
 
-- `status` : 16bitのSTATUSレジスタ
+- `status` : 16-bit STATUS register
