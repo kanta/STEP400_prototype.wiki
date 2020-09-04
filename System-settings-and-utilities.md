@@ -1,6 +1,6 @@
 ## System settings
 ### `/setDestIp`
-Timing : Always
+Timing: Always
 
 Set the destination IP address (`destIp`) to where should STEP400 send messages reply to query or report internal state changes, etc.
 The IP address where this message was sent sets to `destIp`.
@@ -17,7 +17,7 @@ Response:
 - `isNewDestIp` : Indicates if `destIp` has been changed. 1 if it has been changed, or 0 if the same address has already been set.
 
 ### `/enableBusyReport (int)motorID (bool)enable`
-Timing : Always
+Timing: Always
 
 The following message is sent automatically when there is a change in the BUSY status of the specified motor.
 
@@ -29,7 +29,7 @@ The following message is sent automatically when there is a change in the BUSY s
 - `state` : 1 in case of a BUSY, 0 in case of no longer being a BUSY.
 
 ### `/enableHizReport (int)motorID (bool)enable`
-Timing : Always
+Timing: Always
 
 The following message is sent automatically when there is a change in the High Z (high impedance) state of the specified motor.
 
@@ -41,7 +41,7 @@ The following message is sent automatically when there is a change in the High Z
 - `state` : 1 in case of High Z state, 0 in case of not High Z state.
 
 ### `/enableMotorStatusReport (int)motorID (bool)enable`
-Timing : Always
+Timing: Always
 
 The following messages are sent automatically when there is a change in the operating status (motorStatus) of the specified motor.
 
@@ -64,7 +64,7 @@ The following messages are sent automatically when there is a change in the oper
 - `motorID` : 1-4, 255
 - `STEP_SEL` : 0-7
 
-Timing : High Z state
+Timing: High Z state
 
 Switches the micro stepping mode.
 
@@ -86,7 +86,7 @@ In the constant-current control mode (current mode), only full-step to 1/16 micr
 ### `/getMicrostepMode (int)motorID`
 - `motorID` : 1-4, 255
 
-Timing : Always
+Timing: Always
 
 Get the mode of microstepping. See `/setMicrostepMode` for STEP_SEL.
 
@@ -107,7 +107,7 @@ It has the same response as the following `getLowSpeedOptimizeThreshold`.
 ### `/getLowSpeedOptimizeThreshold (int)motorID`
 - `motorID` : 1-4, 255
 
-Timing : Always
+Timing: Always
 
 Response:
 
@@ -118,7 +118,7 @@ Response:
 ### `/getStatus (int)motorID`
 - `motorID` : 1-4, 255
 
-Timing : Always
+Timing: Always
 
 Get the STATUS of the motor driver (PowerSTEP01). The STATUS includes the status of the motor, alarms and switches.
 
