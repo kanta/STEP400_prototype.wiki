@@ -8,11 +8,11 @@
   * Homing and absolute position management
   * Servo mode
 * OSC command reference
-  * System settings and utilities
-  * Alarm settings
-  * Speed profile
-  * KVAL and TVAL
-  * Homing and Limiting
+  * [[System settings and utilities]]
+  * [[Alarm settings]]
+  * [[Speed profile]]
+  * [[KVAL and TVAL]]
+  * [[Homing and Limiting]]
   * Absolute position management
   * Motor control
   * Stop and HiZ
