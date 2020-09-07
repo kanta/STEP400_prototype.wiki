@@ -3,9 +3,9 @@
 - `ACT` : 0-1
 - `speed` : -15625 - 15625 [step/s]
 
-タイミング：常時
+Timing: Always
 
-指定の速度で回転し、HOMEスイッチ端子が閉状態になるとACTの値に応じた処理を行います。
+When the actuator rotates at the specified speed and the HOME switch terminal is closed, processing is performed in accordance with the ACT value.
 
 | ACT | 処理 |
 | --- | --- |
