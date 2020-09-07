@@ -1,19 +1,19 @@
-## 電源の接続
-### 使用できる電源について
-STEP400にはDC12Vから72Vまで入力可能です。この電圧は直接モータドライバに供給されます。また基板上で5Vと3.3Vに降圧されて制御電源に使用しています。
-USB端子にPCなどを接続した場合は制御電源のみ供給されます。必要な電流は、使用するモータの種類や数、駆動電圧によって異なります。
+## Power connection
+### Available power supplies
+The STEP400 is capable of inputting from 12V DC to 72V DC. This voltage is supplied directly to the motor driver. It is also stepped down to 5V and 3.3V on the board for control power.
+If a PC or other device is connected to the USB port, only the control power is supplied. The required current depends on the type and number of motors and drive voltage.
 
-もしこれから電源を手配するのでしたら、24Vで3A以上流せるものがあれば、いろいろな目的に幅広く使えると思います。
+If you are going to arrange for a power supply, it is better to choose one that can flow at least 3A at 24V. It can be used for a wide variety of purposes.
 ![Power Supply](http://ponoor.com/manage/wp-content/uploads/2020/08/IMG_0167.jpg)
 
-### 電源端子
-ターミナルには4つのねじ式端子があり、左手の2個がマイナス、右手の2個がプラスの端子です。ねじ径はM3です。直接ケーブルの芯線を締めこむこともできますが、専用の端子を使うとより確実に接続できます。
-適合する端子の例としては以下のものがあります。
+### Power supply terminals
+The terminal has four screw types, two on the left hand side are negative and two on the right hand side are positive. The screw diameter is M3. The core wire of the cable can be directly tightened, but special terminals can be used for a more secure connection.
+The following are examples of compatible terminals;
 
-- ニチフ TMEX1.25-3N
+- NICHIFU TMEX1.25-3N
 ![Power Input Polarity](http://ponoor.com/data/img/STEP400/STEP400_powerin.jpg)
 
-## モータの接続
+## Motor connection
 STEP400はバイポーラ型ステッピングモータで、相電流が5A程度以下のものが使用可能です。
 使用可能なモータの例についてはこちらを参照してください。
 
