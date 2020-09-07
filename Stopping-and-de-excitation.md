@@ -1,35 +1,36 @@
 ### `/softStop (int)motorID`
 - `motorID` : 1-4, 255
 
-タイミング：常時
+Timing: Always
 
-スピードプロファイルに従って減速したのち、モータを励磁したまま停止します。モータが停止するまではBUSY状態になります。もともとHiZ状態だった場合は、停止したままモータが励磁します。
+After decelerating according to the speed profile, it stops with the motor excited. Remains in the BUSY state until the motor stops. If it was originally in the High Z state, the motor is excited with stopping.
 
-サーボモードだった場合は解除されます。
+If it was in servo mode, it will be released.
 
 ### `/hardStop (int)motorID`
 - `motorID` : 1-4, 255
 
-タイミング：常時
+Timing: Always
 
-モータを即時停止し、励磁したままにします。モータが停止するまではBUSY状態になります。もともとHiZ状態だった場合は、停止したままモータが励磁します。
+Immediately stops the motor and leave it excited. Remains in the BUSY state until the motor stops. If it was originally in the High Z state, the motor is excited with stopping.
 
-サーボモードだった場合は解除されます。
+If it was in servo mode, it will be released.
 
 ### `/softHiZ (int)motorID`
 - `motorID` : 1-4, 255
 
-タイミング：常時
+Timing: Always
 
-スピードプロファイルに従って減速したのち、モータを停止して励磁を解除します。励磁が解除されるとHiZ状態になります。モータが停止するまではBUSY状態になります。
+Decelerate according to the speed profile and then stop the motor to de-excite it. When the motor is de-excited, it goes into the High Z state. Remains in the BUSY state until the motor is stopped.
 
-サーボモードだった場合は解除されます。
+
+If it was in servo mode, it will be released.
 
 ### `/hardHiZ (int)motorID`
 - `motorID` : 1-4, 255
 
-タイミング：常時
+Timing: Always
 
-モータを即時停止し、励磁を解除します。励磁が解除されるとHiZ状態になります。モータが停止するまではBUSY状態になります。
+Immediately stops the motor and de-excites the motor. When the motor is de-excited, it goes into the High Z state. Remains in the BUSY state until the motor is stopped.
 
-サーボモードだった場合は解除されます。
+If it was in servo mode, it will be released.
