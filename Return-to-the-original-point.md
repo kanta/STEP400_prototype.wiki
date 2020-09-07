@@ -7,87 +7,85 @@ Timing: Always
 
 When the actuator rotates at the specified speed and the HOME switch terminal is closed, processing is performed in accordance with the ACT value.
 
-| ACT | 処理 |
+| ACT | Processing |
 | --- | --- |
-| 0 | ABS_POSレジスタをリセットします |
-| 1 | ASB_POSレジスタの内容をMARKレジスタにコピーします |
+| 0 | Reset the ABS_POS register |
+| 1 | Copy the contents of the ASB_POS register to the MARK register |
 
-その後softStopしますが、`/setSwMode`コマンドでSW_MODEが0に設定されていると、softStopではなくhardStopになります。このコマンドは、モータが停止するまでBUSY状態を保ちます。
+Then a SoftStop takes place, but if the SW_MODE is set to 0 in the `/setSwMode` command, it will be a hardStop instead of a softStop. This command will keep the BUSY state until the motor stops.
 
 ### `/releaseSw (int)motorID (bool)ACT (bool)DIR`
 - `motorID` : 1-4, 255
 - `ACT` : 0-1
 - `DIR` : 0-1
 
-タイミング：常時
+Timing: Always
 
-指定方向にminimum speed（初期状態では5[step/s]）で回転し、HOMEスイッチ端子が開状態になると、ACTの値に応じた処理を行います。ACTの処理内容は`/goUntil`と同じです。その後hardStopします。
-| DIR | 方向 |
+When the motor rotates at minimum speed (5[step/s] by default), and the HOME switch pin becomes open, processing is done according to the ACT value. Then, hardStop takes place.
+| DIR | Motor direction |
 | --- | --- |
-| 1 | 正転方向 |
-| 0 | 逆転方向 |
+| 1 | Forward |
+| 0 | Reverse |
 
 ### `/getHomeSw (int)motorID`
 - `motorID` : 1-4, 255
 
-タイミング：常時
+Timing: Always
 
-HOMEスイッチの状態を取得します。
+Gets the status of the HOME switch.
 
-返答:
+Response:
 
 ```
 /homeSw (int)motorID (bool)swState (bool)direction
 ```
-| swState | 状態 |
+| swState | Status |
 | --- | --- |
-| 0 | Open, 反応していない状態 |
-| 1 | Closed, 反応している状態 | 
+| 0 | Open, Unresponsive state |
+| 1 | Closed, Reactive state | 
 
-| direction | 方向 |
+| DIR | Motor direction |
 | --- | --- |
-| 1 | 正転方向 |
-| 0 | 逆転方向 |
-
+| 1 | Forward |
+| 0 | Reverse |
 
 ### `/enableHomeSwReport (int)motorID (bool)enable`
-タイミング：常時
+Timing: Always
 
-指定したモータのHOMEスイッチ端子の状態に変化があったら自動で下記のメッセージを送信します。
+The following message is sent automatically when there is a change in the status of the HOME switch terminal of the specified motor.
 
 ```
 /homeSw (int)motorID (bool)swState
 ```
 
-- `motorID` : モータのID (1-4)
+- `motorID` : Motor ID (1-4)
 - `swState` : 
 
-| swState | 状態 |
+| swState | Status |
 | --- | --- |
-| 0 | Open, 反応していない状態 |
-| 1 | Closed, 反応している状態 | 
-
+| 0 | Open, Unresponsive state |
+| 1 | Closed, Reactive state | 
 
 ### `/setHomeSwMode (int)motorID (bool)SW_MODE`
 - `motorID` : 1-4, 255
 - `SW_MODE` : 0-1
 
-タイミング：HiZ状態
+Timing: High Z state
 
-HOMEスイッチ端子に入力があった際に即時停止するかどうか(Switch mode)を指定します。
+Specifies whether to stop immediately when there is an input to the HOME switch terminal (switch mode).
 | SW_MODE | Switch mode |
 | --- | --- |
-| 0 | HardStop interrupt （即時停止する）|
-| 1 | User disposal （停止しない）|
+| 0 | HardStop interrupt|
+| 1 | User disposal|
 
-初期状態では1のUser disposalになっています。
+By default, it is set to 1 (User disposal).
 
 ### `/getHomeSwMode (int)motorID`
-タイミング：常時
+Timing: Always
 
-上記のSwitch modeを取得します。
+Gets the above Switch mode.
 
-返答:
+Response:
 
 ``` 
 /swMode (int)motorID (bool)swMode
@@ -96,32 +94,32 @@ HOMEスイッチ端子に入力があった際に即時停止するかどうか(
 ### `/goHome (int)motorID`
 - `motorID` : 1-4, 255
 
-タイミング：BUSY解除時
+Timing: When BUSY is released
 
-HOME位置までスピードプロファイルに従って移動します。
+Moves according to the speed profile to the HOME position.
 
 ### `/goMark (int)motorID`
 - `motorID` : 1-4, 255
 
-タイミング：BUSY解除時
+Timing: When BUSY is released
 
-MARK位置までスピードプロファイルに従って移動します。
+Moves according to the speed profile to the MARK position.
 
 ### `/setMark (int)motorID (int)mark`
 - `motorID` : 1-4, 255
 
-タイミング：常時
+Timing: Always
 
-markを任意の位置に設定します。
+Sets the mark to the desired position.
 
 ### `/getMark (int)motorID`
 - `motorID` : 1-4, 255
 
-タイミング：常時
+Timing: Always
 
-MARKの位置を取得します。
+Gets the position of MARK.
 
-返答:
+Response:
 
 ```
 /mark (int)motorID (int)mark
