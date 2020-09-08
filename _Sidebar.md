@@ -1,7 +1,7 @@
 ## English
 * [[home]]
 * [[Tutorial]]
-* Settings
+* [[Connections and settings]]
 * Functions
   * Voltage mode and current mode
   * Speed profile and type of motor motions
