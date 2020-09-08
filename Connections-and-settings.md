@@ -39,21 +39,14 @@ It is directly connected to the motor driver IC and can be used for coordinate c
 These pins are separate from the origin, and can be used for limit sensors in the operating range. It can be used to stop the motor by setting up a function to stop the motor, or used completely independently.
 The input terminal is pulled up to 3.3V.
 
-### 接続端子
-JST（日本圧着端子製造株式会社）のXAシリーズコネクタです。適合するコネクタは下記を参照してください。
 ### Connection Terminals
 XA series connectors from JST (J.S.T.MFG.CO.,LTD.) . For compatible connectors, refer to the following;
-
-| 品名 | 型番 | 備考 |
-| ---- | ---- | ---- |
-| （参考）基板ポスト | B03B-XASK-1 (LF)(SN) | 基板上へ実装されている部品|
-| ハウジング | XAP-03V-1 | 差し込むコネクタ部本体 |
-| コンタクト | BXA-001T-P0.6 | ハウジングへ挿入する接続部 |
 
 | Product name | Model number | Remarks
 | ---- | ---- | ---- |
 | (Reference) Circuit Board Post | B03B-XASK-1 (LF)(SN) | Parts mounted on the board|
 | Housing | XAP-03V-1 | Main body of the connector to be inserted |
+| Contact | BXA-001T-P0.6 | Connection to be inserted into housing |
 
 ### Pin assignment
 The pin assignments are the same for HOME and LIMIT.
