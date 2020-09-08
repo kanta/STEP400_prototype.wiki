@@ -16,6 +16,8 @@ The following are examples of compatible terminals;
 ## Motor connection
 STEP400はバイポーラ型ステッピングモータで、相電流が5A程度以下のものが使用可能です。
 使用可能なモータの例についてはこちらを参照してください。
+The STEP400 can be used with bipolar stepping motors with a phase current of around 5A or less.
+Please refer to this page for examples of usable motors.
 
 ### 接続端子
 ![motor connector](http://kanta.but.jp/ponoor.com/data/img/STEP800/STEP800_motorcon_1.JPG)
