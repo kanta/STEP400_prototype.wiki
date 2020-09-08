@@ -14,41 +14,44 @@ The following are examples of compatible terminals;
 ![Power Input Polarity](http://ponoor.com/data/img/STEP400/STEP400_powerin.jpg)
 
 ## Motor connection
-STEP400はバイポーラ型ステッピングモータで、相電流が5A程度以下のものが使用可能です。
-使用可能なモータの例についてはこちらを参照してください。
 The STEP400 can be used with bipolar stepping motors with a phase current of around 5A or less.
 Please refer to this page for examples of usable motors.
 
-### 接続端子
+### Connecting terminals
 ![motor connector](http://kanta.but.jp/ponoor.com/data/img/STEP800/STEP800_motorcon_1.JPG)
-基板上は3.81mm（0.150インチ）ピッチのヘッダ（ユーロスタイル・ターミナルブロック）になっています。嵌合するコネクタには以下のものがあります。
+A 3.81mm (0.150") pitch header (Euro-style terminal block) is provided on the board. The mating connectors include the following;
 
 - TE Connectivity AMP Connectors 284507-4
 - Ningbo Kangnex Elec WJ15EDGK-3.81-4P
 
 ![Bridge Outputs pin assign](http://ponoor.com/data/img/STEP400/STEP400_bridgeOut.jpg)
-接続端子は、左から順に A1, A2, B2, B1 です。A1とA2のペアに一つのコイル、B1とB2のペアにもう一つのコイルがつながるようにします。ペア同士が入れ替わったりペアの中で配線が逆になると、モータ回転方向が逆になります。基板全体で接続ルールが統一されていると使用時に便利です。
+The connection terminals, from left to right: A1, A2, B2, B1. One coil should be connected to the A1-A2 pair and the other to the B1-B2 pair. If the pairs are swapped or the wiring is switched in the pair, the direction of motor rotation will be reversed. It is useful to have the same connection rules for the entire board.
 
 
-## センサ/スイッチの接続
-各軸に対してHOMEとLIMITの2つの端子があり、センサやスイッチを接続できます。各端子の役割は以下のようになっています。
+## Sensor/Switch Connections.
+There are two terminals for each axis, HOME and LIMIT, to which sensors and switches can be connected. The roles of each terminals are as follows;
 
 ### HOME
-原点検出用入力端子です。ステッピングモータは自分の位置を検出することができないため、別途センサを使って起動時に原点復帰の動作が必要です。
-モータドライバICに直接接続されていて、ドライバでの座標管理に使用することができます。入力端子はドライバIC内部で3.3Vでプルアップされています。
+Input terminal for origin detection. Since the stepping motor cannot detect its own position, a separate sensor is required to return to the home position at startup.
+It is directly connected to the motor driver IC and can be used for coordinate control by the driver. The input pin is pulled up at 3.3 V inside the driver IC.
 
 ### LIMIT
-原点とは別に、動作範囲のリミットセンサなどに使用可能な端子です。設定でモータを停止する機能を持たせることもできますが、全く独立して使用することもできます。
-入力端子は3.3Vにプルアップされています。
+These pins are separate from the origin, and can be used for limit sensors in the operating range. It can be used to stop the motor by setting up a function to stop the motor, or used completely independently.
+The input terminal is pulled up to 3.3V.
 
 ### 接続端子
 JST（日本圧着端子製造株式会社）のXAシリーズコネクタです。適合するコネクタは下記を参照してください。
+### Connection Terminals
+XA series connectors from JST (J.S.T.MFG.CO.,LTD.) . For compatible connectors, refer to the following;
 
 | 品名 | 型番 | 備考 |
 | ---- | ---- | ---- |
 | （参考）基板ポスト | B03B-XASK-1 (LF)(SN) | 基板上へ実装されている部品|
 | ハウジング | XAP-03V-1 | 差し込むコネクタ部本体 |
 | コンタクト | BXA-001T-P0.6 | ハウジングへ挿入する接続部 |
+
+| Product name | Model number | Remarks
+| ---- | ---- | ---- |
 
 ### ピン配置
 ピン配置はHOMEとLIMIT共通です。
