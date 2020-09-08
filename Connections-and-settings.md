@@ -59,7 +59,7 @@ The pin assignments are the same for HOME and LIMIT.
 
 The driver responds when the input terminal changes from High (3.3v) to Low (0V). Therefore, the mechanism and sensor (or switch) must be combined so that the contacts are open (normal open) under normal conditions.
 
-## DIP switch settings.
+## DIP switch settings
 Sets the ID for STEP400, which is used to reply to OSC messages and is also reflected in the IP address and send port number.  
 The ID is set in binary digits. For more information on setting the DIP switches in binary digits, click here.  
 [Channel setting with DIP switches](https://www.soundhouse.co.jp/howto/light/dmx-dip/)
@@ -80,5 +80,5 @@ Individual MAC addresses are assigned to STEP400, but the initial values are as 
 ### SETUP switch
 We are going to make a feature where you can press this switch to reset or power up to enter setup mode, but the feature isn't implemented yet, so currently pressing it doesn't do anything! If you need to change the network settings, it is necessary to rewrite the firmware directly.
 
-### microSD card.
+### microSD card
 Likewise, we haven't made anything yet, but we are looking into ways to get the setup done via SD card.
