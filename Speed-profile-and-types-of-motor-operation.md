@@ -1,39 +1,35 @@
-## スピードプロファイル
-### 概要
-モータ動作に先立ち、あらかじめ設定しておく動作の加速度、減速度、最大速さです。
-これらは
+## Speed profile
+### Overview
+Prior to motor operation, the acceleration, deceleration, and maximum speed values of the motion must be set in advance.
+It depends on the following;
+- Motor Specifications
+- Power supply voltage
+- load (e.g. on a load cell)
+- Voltage control or current control
+You need to set the values as you check them in the real environment.
 
-- モータのスペック
-- 電源電圧
-- 負荷
-- 電圧制御か電流制御か
+### Values to be set
+Acceleration(acc), Deceleration(dec), and maxSpeed. You can also set the minimum speed (minSpeed) as a function of the motor driver, but it is fixed at 0 on the firmware side because it is unlikely to be used in the field.
 
-などによって取れる値の範囲が変わりますので、実際の環境で確かめながら値を設定していく必要があります。
+## Type of motor operation
+### Constant speed driving
+This command reaches the speed specified by the acceleration/deceleration rate of the pre-set speed profile and then maintains a constant speed. It continues to rotate until 0 is specified or a stop command is sent. The range of speed that can be specified is limited to the maximum speed of the speed profile. It will be BUSY state during acceleration and deceleration.
 
-### 設定する値
-加速度acc, 減速度dec, 最大速さmaxSpeedの3種類の値です。モータドライバの機能としては最小速さminSpeedも設定できますが、実際の現場で使うことはほぼ無いと思われるため、ファームウェア側で0に固定しています。
+### Positional driving
+The trapezoidal drive to the specified position is performed according to the speed profile. In other words, it accelerates according to the acceleration of the speed profile, drives at a constant speed when it reaches the maximum speed, and then decelerates at a specified deceleration rate. The motor starts deceleration at the timing calculated backwards to stop at a specified position. It remains in the BUSY state until the motor stops.
 
-## モータ動作の種類
-### 一定速運転
-あらかじめ設定されたスピードプロファイルの加速度・減速度で指定された速度へ到達し、その後一定速を維持するコマンドです。速度に0を指定するか、停止コマンドを送るまで回り続けます。指定できる速度の範囲は、スピードプロファイルの最大速さに制限されます。加速中と減速中はBUSY状態になります。
+### Servo mode
+This is not a function of the motor driver, but a type of driving implemented in the firmware. It constantly updates the speed of constant speed operation to follow a given target position. This is a method of operation similar to a radio controlled servo motor. No other motor movement commands can be sent while the motor is operating in this mode.
 
-### 位置決め運転
-指定された位置へ向かって、スピードプロファイルに従って台形運転を行います。すなわち、スピードプロファイルの加速度に従って加速し、最大速さまで到達したら一定速で運転し、その後指定の減速度で減速しますが、指定位置で停止するように逆算したタイミングで減速を開始します。モータが停止するまでBUSY状態になります。
+### Types of stops
+There are two options with a total of four different commands, as follows;
 
-### サーボモード
-これはモータドライバの機能ではなく、ファームウェアで実装されている運転の種類です。一定速運転の速度を常時更新して、与えられた目標位置に追従するようにします。ラジコンのサーボモータのような動作方法です。このモードで動いている間は、ほかのモータ動作コマンドを送ることはできません。
+- Decelerate according to the speed profile or stop instantly.
+- Keep magnetized or put in a high impedance(High Z) state after stopping.
 
-### 停止の種類
-以下の2種類の選択肢があり、合計4種類のコマンドがあります。
-
-- スピードプロファイルに従って減速するか、瞬時に停止するか
-- 停止後も励磁状態を保つか、ハイ・インピーダンス状態にするか
-
-| 停止後の状態 | 減速停止 | 瞬間停止 |
+| State after stop | Deceleration stop | Momentary stop |
 | --- | --- | --- |
-| 励磁 | SoftStop | HardStop |
+| Excitation | SoftStop | HardStop |
 | HiZ | SoftHiZ | HardHiZ |
 
-励磁状態とは、`KVAL_HOLD`に応じた電圧や`TVAL_HOLD`の値に応じた電流が流れて、モータの位置を保持するトルクがかかっている状態です。ハイ・インピーダンス状態は、電流が遮断されて保持トルクがない状態です。
-
-
+The excited state is the state in which the torque to hold the position of the motor is applied by the voltage according to `KVAL_HOLD` or the current according to the value of `TVAL_HOLD`. The high impedance state is the state where the current is cut off and there is no holding torque.
