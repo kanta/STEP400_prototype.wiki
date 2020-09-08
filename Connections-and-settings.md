@@ -52,39 +52,40 @@ XA series connectors from JST (J.S.T.MFG.CO.,LTD.) . For compatible connectors, 
 
 | Product name | Model number | Remarks
 | ---- | ---- | ---- |
+| (Reference) Circuit Board Post | B03B-XASK-1 (LF)(SN) | Parts mounted on the board|
+| Housing | XAP-03V-1 | Main body of the connector to be inserted |
 
-### ピン配置
-ピン配置はHOMEとLIMIT共通です。
+### Pin assignment
+The pin assignments are the same for HOME and LIMIT.
 
-| ピン番号 | 機能 |
+| Pin number | Function |
 | ---- | ---- |
 | 1 | GND |
-| 2 | SW/センサ入力 |
-| 3 | 5V出力 | 
+| 2 | SW/sensor input |
+| 3 | 5V output | 
 
-ドライバ側は、入力端子がHigh(3.3v)からLow(0V)に遷移したタイミングで反応しますので、通常時に接点が開いている（ノーマルオープン）状態になるように機構とセンサ（またはスイッチ）を組み合わせる必要があります。
+The driver responds when the input terminal changes from High (3.3v) to Low (0V). Therefore, the mechanism and sensor (or switch) must be combined so that the contacts are open (normal open) under normal conditions.
 
-## DIPスイッチの設定
-STEP400のIDを設定します。IDはOSCメッセージの返答に使われるほか、IPアドレスや送信ポート番号にも反映されます。  
-IDは2進数で設定します。DIPスイッチによる2進数での設定はこちらが参考になります。  
-[ディップスイッチによるチャンネル設定](https://www.soundhouse.co.jp/howto/light/dmx-dip/)
+## DIP switch settings.
+Sets the ID for STEP400, which is used to reply to OSC messages and is also reflected in the IP address and send port number.  
+The ID is set in binary digits. For more information on setting the DIP switches in binary digits, click here.  
+[Channel setting with DIP switches](https://www.soundhouse.co.jp/howto/light/dmx-dip/)
 
-
-## ネットワークの設定
-### 初期設定
-| 項目 | 初期値 |
+## Network settings
+### Initial settings
+| Item | Initial value |
 | ---- | ---- |
-| IPアドレス | 10.0.0.100+ID |
-| MACアドレス | 0x60, 0x95, 0xCE, 0x10, 0x02, 0x00+ID |
-| 返信先アドレス | 10.0.0.10 |
-| OSC受信ポート | 50000 |
-| OSC送信ポート | 50100+ID |
+| IP address | 10.0.0.100+ID |
+| MAC address | 0x60, 0x95, 0xCE, 0x10, 0x02, 0x00+ID |
+| Destination address | 10.0.0.10 |
+| OSC incoming port | 50000 |
+| OSC outgoing port | 50100+ID |
 
-### MACアドレス
-STEP400には個別のMACアドレスを割り振っていますが、初期値は上記の通りになっています。使用開始時にMACアドレスの設定をお願いします。
+### MAC address
+Individual MAC addresses are assigned to STEP400, but the initial values are as shown above. Please set the MAC address at the beginning of use.
 
-### SETUPスイッチ
-このスイッチを押しながらリセットあるいは電源投入をすると、セットアップモードに入る、という機能を作る予定ですが、まだ機能が実装されていないので現状では押しても何も起きません！ネットワーク設定を変更する場合はファームウェアを直接書き換えて書き込みなおす必要があります。
+### SETUP switch
+We are going to make a feature where you can press this switch to reset or power up to enter setup mode, but the feature isn't implemented yet, so currently pressing it doesn't do anything! If you need to change the network settings, it is necessary to rewrite the firmware directly.
 
-### microSDカード
-同じくまだ何も作っていないのですが、設定をSDカード経由でできる方法を検討中です。
+### microSD card.
+Likewise, we haven't made anything yet, but we are looking into ways to get the setup done via SD card.
