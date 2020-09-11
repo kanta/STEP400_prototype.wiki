@@ -19,7 +19,7 @@
   * [[Servo mode]]
 * Technical information
   * [[Hardware]]
-  * [[Compile the Arduino sketch]]
+  * [[Compiling the Arduino sketch]]
 
 
 ## 日本語
