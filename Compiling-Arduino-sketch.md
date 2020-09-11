@@ -1,24 +1,24 @@
-## Boardの選択
-STEP400はArduino Zero互換です。Arduino IDEのBoard Manegerから、"Arduino SAMD Boards (32-bits ARM Cortex-M0+)" をインストールしてください。この手順は以下のページが参考になります。
+## Select board
+STEP400 is compatible with Arduino Zero, so install "Arduino SAMD Boards (32-bits ARM Cortex-M0+)" from the Arduino IDE's Board Maneger. You can refer to the following page for this procedure.
 
 [Getting started with the Arduino Zero](https://www.arduino.cc/en/Guide/ArduinoZero)
 
-
-## ライブラリのインストール
+## Installing library
 ### OSC library
-CNMATの[OSC Library](https://github.com/CNMAT/OSC)をインストールします。Arduino IDEの「ライブラリを管理」から "OSC" という名称のライブラリをインストールしてください。製作者が組織名のCNMATではなく、Adrian Freed, Yotam Mann という個人名で表示されていますのでご注意ください。
+Install the [OSC Library](https://github.com/CNMAT/OSC) from CNMAT.
+In the Arduino IDE, go to "Manage Libraries" and install the library named "OSC". Note that the creators are listed as Adrian Freed and Yotam Mann, not as the organization name CNMAT.
 ![](http://ponoor.com/manage/wp-content/uploads/2020/09/OSC_library_manager.png)
 
 ### Ponoor_PowerSTEP01_Library
-次に[Ponoor_PowerSTEP01_Library](https://github.com/ponoor/Ponoor_PowerSTEP01_Library)をインストールします。こちらはIDEからインストールできませんので、Githubからzipファイルを落として、Arduinoのライブラリフォルダにインストールしてください。
+Next, install [Ponoor_PowerSTEP01_Library](https://github.com/ponoor/Ponoor_PowerSTEP01_Library). You can't install this from the IDE, so please download the zip file from Github and install it in your Arduino's library folder.
 
-## スケッチのコンパイル
-レポジトリのファイルは、Visual Studio のプラグイン ([VisualMicro](https://www.visualmicro.com/)) のファイルが一緒にアップされていますが、そのまま Arduino IDE から開くことができます。
-スケッチはこちらのファイルです。
+## Compiling a sketch
+The files in the repository are uploaded together with the Visual Studio plugin ([VisualMicro](https://www.visualmicro.com/)) files, but you can open them directly from the Arduino IDE.
+The sketch is here;
 [https://github.com/kanta/STEP400_prototype/blob/master/rev4/STEP400_proto_r4_firmware/STEP400_proto_r4_firmware/STEP400_proto_r4_firmware.ino](https://github.com/kanta/STEP400_prototype/blob/master/rev4/STEP400_proto_r4_firmware/STEP400_proto_r4_firmware/STEP400_proto_r4_firmware.ino)
 
-Arduino IDEでボード "Arduino Zero (Native USB port)" を選択し、コンパイルしてください。
+In the Arduino IDE, select the board "Arduino Zero (Native USB port)" and compile it.
 
-## 書き込み時の留意点
-- 基板にUSBのみを接続した場合、スケッチの書き込みはできますが、モータドライバのチップが起動しないので、ドライバとメッセージのやり取りが発生する操作はできません。
-- Arduino Zero の癖なのか、書き込みに失敗することがあるようです。その場合はRESETスイッチをダブルクリックして、bootloaderモードにして再試行してみてください。bootloaderモードではスケッチは起動せず、Lがゆっくりフェードする状態になります。また通常時とは別のシリアルポートになりますので、選択しなおしてください。
+## Notes on writing
+- If you connect only USB to the board, you can write sketches, but the motor driver chip won't boot up. So you can't perform any operations that involve exchanging messages with the driver.
+- It seems to be a quirk of the Arduino Zero that it sometimes fails to write. In that case, try double-clicking the RESET switch and putting it in bootloader mode and trying again. In bootloader mode, the sketch won't boot and L will fade slowly. Also, you have to select a different serial port from the normal one.
