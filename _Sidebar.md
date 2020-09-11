@@ -2,24 +2,24 @@
 * [[home]]
 * [[Tutorial]]
 * [[Connections and settings]]
-* Functions
-  * Voltage mode and current mode
-  * Speed profile and type of motor motions
+* [[Function description]]
+  * [[Voltage control and current control]]
+  * [[Speed profile]]
   * Homing and absolute position management
-  * Servo mode
+  * [[Servo mode]]
 * OSC command reference
   * [[System settings and utilities]]
   * [[Alarm settings]]
   * [[Speed profile]]
   * [[KVAL and TVAL]]
   * [[Homing and Limiting]]
-  * Absolute position management
-  * Motor control
+  * [[Absolute position management]]
+  * [[Motor control]]
   * Stop and HiZ
-  * Servo mode
+  * [[Servo mode]]
 * Technical information
-  * Hardware
-  * Compile the Arduino sketch
+  * [[Hardware]]
+  * [[Compile the Arduino sketch]]
 
 
 ## 日本語
