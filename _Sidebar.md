@@ -15,7 +15,7 @@
   * [[Homing and Limiting]]
   * [[Absolute position management]]
   * [[Motor control]]
-  * Stop and HiZ
+  * [[Stop and HiZ]]
   * [[Servo mode]]
 * Technical information
   * [[Hardware]]
