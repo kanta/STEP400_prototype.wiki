@@ -1,6 +1,6 @@
 ## Sample files for this tutorial
 ### Max (under development)
-
+Since the Max sample covers the most information so far, we encourage you to [download Max](https://cycling74.com/downloads) and try with the following patch.
 [STEP400_proto_r4.maxpat](https://www.dropbox.com/s/ho8j1dj120b6jcb/STEP400_proto_r4.maxpat?dl=0)
 
 This is an exactly same file of:
@@ -22,8 +22,8 @@ To simplify the conditions for this tutorial, we will assume that the PC and the
 See [here](https://github.com/kanta/STEP400_prototype/wiki/%E6%8E%A5%E7%B6%9A%E3%81%A8%E8%A8%AD%E5%AE%9A) for more information on connecting the board to the motor and the power supply.
 
 ## Network settings
-### Configulation Tool
-You can change the network settings using the Config Tool (HTML+JavaScript) to generate a configuration file to be written into the microSD card, but we will use the default settings here, just leave the microSD slot empty.
+### Configutation Tool
+You can change the network settings using the Configuration Tool (HTML+JavaScript) to generate a configuration file to be written into the microSD card, but we will use the default settings here, just leave the microSD slot empty.
 
 ### Board side
 The DIP switch on the board must be set to 1. That is, only the digit 1 is ON, and all other digits are OFF. In this state, the board has the following network settings.
@@ -32,8 +32,8 @@ The DIP switch on the board must be set to 1. That is, only the digit 1 is ON, a
 | ---- | ---- |
 | IP address | 10.0.0.101 |
 | Reply address | 10.0.0.10 |
-| OSC receive port | 50000 |
-| OSC transmit port | 50101 |
+| OSC incoming port | 50000 |
+| OSC outgoing port | 50101 |
 
 ### PC side
 Set the fixed IP to the Ethernet port to which STEP400 is connected. Set it as follows.
