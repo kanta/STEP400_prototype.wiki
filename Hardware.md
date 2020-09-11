@@ -66,9 +66,9 @@ A 16MHz crystal oscillator is connected to the OSCIN of Motor ID 1's PowerSTEP01
 If the internal clock is used, the movement may shift gradually during constant speed operation.
 
 
-## ハードウェア的に使えないPowerSTEP01の機能
+## Hardware-unavailable PowerSTEP01 features
 ### STCK
-配線されていないので、Step Clock動作はできません。
+Since it is not wired, Step Clock operation is not possible.
 
 ### ADCIN
-配線されていないので使用できません。ADC入力の値をもとにアラームを発生させるUVLO_ADCは必ず無効にしてください。
+It is not wired and cannot be used. Be sure to disable UVLO_ADC, which generates an alarm based on the value of the ADC input.
