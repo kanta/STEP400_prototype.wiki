@@ -22,7 +22,7 @@ To simplify the conditions for this tutorial, we will assume that the PC and the
 See [here](https://github.com/kanta/STEP400_prototype/wiki/%E6%8E%A5%E7%B6%9A%E3%81%A8%E8%A8%AD%E5%AE%9A) for more information on connecting the board to the motor and the power supply.
 
 ## Network settings
-### Config Tool
+### Configulation Tool
 You can change the network settings using the Config Tool (HTML+JavaScript) to generate a configuration file to be written into the microSD card, but we will use the default settings here, just leave the microSD slot empty.
 
 ### Board side
