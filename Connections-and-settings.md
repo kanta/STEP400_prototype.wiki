@@ -32,11 +32,11 @@ The connection terminals, from left to right: A1, A2, B2, B1. One coil should be
 There are two terminals for each axis to which sensors and switches can be connected: HOME and LIMIT. The roles of each terminals are the following:
 
 ### HOME
-Input terminal for origin detection. Since the stepper motor cannot detect its own position, a separate sensor is required to return to the home position at startup.
+Input terminal for home position detection. Since the stepper motor cannot detect its own position, a separate sensor is required to return to the home position at startup.
 It is directly connected to the motor driver IC and can be used to assist driver control. The input pin is pulled up at 3.3 V inside the driver IC.
 
 ### LIMIT
-These pins, which are separate from the origin pin, can be used to limit sensors in their operating range. It can be used to stop the motor by setting up a function to stop the motor, or used completely independently.
+These pins, which are separate from HOME, can be used to limit mechanical operating range of motors. It can be used to stop the motor by setting up a function to stop the motor.
 The input terminal is pulled up to 3.3V.
 
 ### Connection Terminals
@@ -54,7 +54,7 @@ The pin assignments are the same for HOME and LIMIT.
 | Pin number | Function |
 | ---- | ---- |
 | 1 | GND |
-| 2 | SW/sensor input |
+| 2 | Sensor/switch input |
 | 3 | 5V output | 
 
 The driver responds when the input terminal changes from High (3.3v) to Low (0V). Therefore, the mechanism and sensor (or switch) must be combined in such a way that the contacts are open (normal open) under normal conditions.
