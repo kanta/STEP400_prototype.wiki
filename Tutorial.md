@@ -1,6 +1,6 @@
 ## Sample files for this tutorial
 ### Max (under development)
-Since the Max sample file covers the most amount of information so far, we recommended that you start with [download Max](https://cycling74.com/downloads) and testing the following patch.
+Since the Max sample file covers the most amount of information so far, we recommended that you start with [downloading Max](https://cycling74.com/downloads) and testing the following patch:
 [STEP400_proto_r4.maxpat](https://www.dropbox.com/s/ho8j1dj120b6jcb/STEP400_proto_r4.maxpat?dl=0)
 
 This is an exactly same file as this one:
@@ -22,7 +22,7 @@ Click [here](https://github.com/kanta/STEP400_prototype/wiki/Connections-and-set
 
 ## Network settings
 ### Configuration Tool
-You have the possibility to change your network settings using the Configuration Tool (HTML+JavaScript) to generate a configuration file, which can then be written onto a microSD card, In this tutorial however, we will use the default settings, so you can just leave the microSD slot empty.
+You have the possibility to change your network settings using the Configuration Tool (HTML+JavaScript) to generate a configuration file, which can then be written onto a microSD card. In this tutorial however, we will use the default settings, so you can just leave the microSD slot empty.
 
 ### Board side
 The DIP switch on the board must be set to 1. That is, only the digit 1 is ON, and all other digits are OFF. In this state, the board has the following network settings.
@@ -44,12 +44,12 @@ Set the static IP to the Ethernet port that STEP400 is connected to. Set it as f
 
 How to set up a static IP depends on the operating system.
 
-Provided you don’t encounter problems with these settings, you should be able to check the connection with commands such as `ping 10.0.0.101` from a Terminal on a Mac, or Command Prompt on a Windows computer. 
+Provided that you don’t encounter problems with these settings, you should be able to check the connection with commands such as `ping 10.0.0.101` from a Terminal on a Mac, or Command Prompt on a Windows computer. 
 
 ## Check the connection
 From here on, the actual operations will vary depending on the environment used for control, but we will focus on describing the actual Open Sound Control messages that are sent and received.
 
-At first, the command `/setDestIp` has to be sent to STEP400 to request its messages address. The destination address is `10.0.0.101`, and the sending port is `50000`. Until this command is received, STEP400 will not send any OSC messages. This is because the operation may become unstable if STEP400 continues to send OSC messages to a non-existent destination.
+At first, the command `/setDestIp` has to be sent to STEP400 to request the address for its messages. The destination address is `10.0.0.101`, and the sending port is `50000`. Until this command is received, STEP400 will not send any OSC messages. This is because the operation may become unstable if STEP400 continues to send OSC messages to a non-existent destination.
 If `/setDestIp` is received without problems, you should get the following response (the receiving port is `50101`):
 
 ```
@@ -64,7 +64,7 @@ Now we're ready to exchange messages.
 ## Get the motor running
 Let's send a command to run the motor. `/run (int)motorID (float)speed` command causes the motor to rotate at the specified speed.
 
-`motorID` specifies which motor to run (the number is printed on the STEP400 board). If you set the ID to `255`, you can send the command to all motors. Possible ID values are 1,2,3,4, or 255.
+`motorID` specifies which motor to run (the number is printed on the STEP400 board). If you set the ID to `255`, you can send the command to all motors. Possible ID values are 1,2,3,4, and 255.
 
 `speed` specifies the speed and the direction of the motor. The range you can specify goes from -15625.0 to 15625.0 step/s. If you're using a motor with 200 steps per revolution, you can specify `200.0` to make one revolution per second. If you specify a negative value, it will simply go backwards. For example, to make one revolution in one second for a motor connected to connector number 1, the OSC message would look like this:
 
@@ -74,7 +74,7 @@ Let's send a command to run the motor. `/run (int)motorID (float)speed` command 
 
 Does it work? If something is wrong with the motor and you want to stop it, set speed to `0.0`, or send the message `/hardHiZ 255` to stop all motors.
 
-In many cases, the motor might not be running smoothly at this point and we will need to make further set up adjustments.
+In many cases, the motor might not be running smoothly at this point and we will need to make further setup adjustments.
 
 ## KVAL setting
 In most cases, the reason for lacking motion smoothness is insufficient (or sometimes excessive) drive voltage. This can be adjusted with the KVAL register. The KVAL register specifies the voltage to drive the motor on a scale of 0 to 255, where 0 means 0V (cannot turn) and 255 means that the motor drive voltage is almost the same as the power supply voltage. For example, if you are using a 24V power supply and you specify 128 for KVAL, the motor will be driven at about 12V.
@@ -101,7 +101,7 @@ You can set KVALs with this command:
 /setKval (int)motorID (int)holdKVAL (int)runKVAL (int)accKVAL (int)setDecKVAL
 ```
 
-Where `motorID` is `1-4, 255`. Possible value for each KVAL is from 0 to 255.
+Where `motorID` is `1-4, 255`. Possible value for each KVAL range from 0 to 255.
 
 Let's set KVAL to `0` for stopping, and gradually increase the value for acceleration and deceleration to the same value as KVAL for constant speed.
 
