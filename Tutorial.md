@@ -42,7 +42,7 @@ Set the static IP to the Ethernet port that STEP400 is connected to. Set it as f
 | IP address| 10.0.0.10 |
 | Subnet mask | 255.255.255.0 |
 
-How to set up a static IP depends on the operating system.
+Usually you can leave empty for rest of items, like Gateway or DNS. How to set up a static IP depends on the operating system.
 
 Provided that you don’t encounter problems with these settings, you should be able to check the connection with commands such as `ping 10.0.0.101` from a Terminal on a Mac, or Command Prompt on a Windows computer. 
 
