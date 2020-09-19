@@ -49,7 +49,7 @@ Provided that you don’t encounter problems with these settings, you should be 
 ## Check the connection
 From here on, the actual operations will vary depending on the environment used for control, but we will focus on describing the actual Open Sound Control messages that are sent and received.
 
-At first, the command `/setDestIp` has to be sent to STEP400 to request the address for its messages. The destination address is `10.0.0.101`, and the sending port is `50000`. Until this command is received, STEP400 will not send any OSC messages. This is because the operation may become unstable if STEP400 continues to send OSC messages to a non-existent destination.
+At first, the command `/setDestIp` has to be sent to STEP400 to tell where should response messages have to be sent. The destination address is `10.0.0.10`, and the sending port is `50000`. Until this command is received, STEP400 will not send any OSC messages. This is because the operation may become unstable if STEP400 continues to send OSC messages to a non-existent destination.
 If `/setDestIp` is received without problems, you should get the following response (the receiving port is `50101`):
 
 ```
