@@ -2,6 +2,7 @@
 * [[home]]
 * [[Tutorial]]
 * [[Connections and settings]]
+  ** Setup with a microSD card
 * [[Function description]]
   * [[Voltage control and current control]]
   * [[Speed profile]]
@@ -26,6 +27,7 @@
 * [[ホーム]]
 * [[チュートリアル]]
 * [[接続と設定]]
+  * [[microSDを用いた設定]]
 * [[機能解説]]
   * [[電圧制御と電流制御]]
   * [[スピードプロファイルとモータ動作の種類]]
