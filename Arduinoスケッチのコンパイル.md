@@ -9,6 +9,9 @@ STEP400はArduino Zero互換です。Arduino IDEのBoard Manegerから、"Arduin
 CNMATの[OSC Library](https://github.com/CNMAT/OSC)をインストールします。Arduino IDEの「ライブラリを管理」から "OSC" という名称のライブラリをインストールしてください。製作者が組織名のCNMATではなく、Adrian Freed, Yotam Mann という個人名で表示されていますのでご注意ください。
 ![](http://ponoor.com/manage/wp-content/uploads/2020/09/OSC_library_manager.png)
 
+### ArduinoJSON
+上記のライブラリマネジャーから "ArduinoJSON"を選択してインストールしてください。
+
 ### Ponoor_PowerSTEP01_Library
 次に[Ponoor_PowerSTEP01_Library](https://github.com/ponoor/Ponoor_PowerSTEP01_Library)をインストールします。こちらはIDEからインストールできませんので、Githubからzipファイルを落として、Arduinoのライブラリフォルダにインストールしてください。
 
