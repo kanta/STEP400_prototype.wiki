@@ -1,4 +1,4 @@
-## Ovewview
+## Overview
 If you insert the micoSD card with a configuration file written in it into STEP400, you can initialize it with the settings written in the file at boot.
 The configuration files can be exported using the Config Tool.
 
