@@ -7,13 +7,17 @@ If you boot without a microSD card inserted, the default values written in the f
 ## Preparing the microSD card
 Only microSD or microSDHC cards can be used, and they must be formatted in FAT16 or FAT32. The file name is limited to 8 characters and the extension is limited to 3 characters.
 
-詳しくは [SDライブラリのリファレンス](https://www.arduino.cc/en/Reference/SD)を参照してください。
+See the [Arduino SD Library reference]((https://www.arduino.cc/en/Reference/SD)) for details.
 
-## 設定ツール (Config Tool)
-設定ファイルはHTMLとJavaScriptによって構成されています。こちらにあるファイルを使用してください。（現在パッケージを準備中です）
+## Configuration tool (Config Tool)
+The configuration tool consists of HTML and JavaScript. You can use this url:
+
+http://ponoor.com/tools/step400-config/
+
+Or, you can download these files from here:
 https://github.com/kanta/STEP400_prototype/tree/master/rev4/configTool
 
-ページの一番上で、過去に書きだした設定ファイルを読み込むことができます。
-設定はページ末尾の "Export" ボタンを押してダウンロードしてください。ファイル名は `config.txt`です。ファイル形式はJSONですが、拡張子が3文字までしか使えないため`.json`ではなく`.txt`になっています。
+At the top of the page, you can load a previous configuration file.
+Click the "Export" button at the bottom of the page to download the configuration. The file name is `config.txt`. Although the file format is JSON, the file extension is changed to `.txt` instead of `.json` because it can only contain three characters.
 
-このファイルをmicroSDカードの一番上の階層へコピーしたうえでSTEP400に差し込みます。この状態で起動、あるいはリセットしてください。設定は起動時にのみ読み込まれます。
+Copy this file to the top level of the microSD card and insert it into STEP 400. Then boot or reset STEP400. The settings are only loaded at startup.
