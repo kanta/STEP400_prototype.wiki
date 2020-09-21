@@ -7,7 +7,7 @@ If you boot without a microSD card inserted, the default values written in the f
 ## Preparing the microSD card
 Only microSD or microSDHC cards can be used, and they must be formatted in FAT16 or FAT32. The file name is limited to 8 characters and the extension is limited to 3 characters.
 
-See the [Arduino SD Library reference]((https://www.arduino.cc/en/Reference/SD)) for details.
+See the [Arduino SD Library reference](https://www.arduino.cc/en/Reference/SD) for details.
 
 ## Configuration tool (Config Tool)
 The configuration tool consists of HTML and JavaScript. You can use this url:
