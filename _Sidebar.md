@@ -2,7 +2,7 @@
 * [[home]]
 * [[Tutorial]]
 * [[Connections and settings]]
-  * Setup with a microSD card
+  * [[Setup with a microSD card]]
 * [[Function description]]
   * [[Voltage control and current control]]
   * [[Speed profile]]
