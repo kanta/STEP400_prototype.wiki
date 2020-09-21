@@ -4,8 +4,8 @@ The configuration files can be exported using the Config Tool.
 
 If you boot without a microSD card inserted, the default values written in the firmware will be used.
 
-## microSDカードの準備
-使用することができるのはmicroSDカードか、microSDHCカードのどちらかのみで、FAT16かFAT32形式でフォーマットされている必要があります。また使用可能なファイル名は8文字まで、拡張子は3文字までに制限されます。
+## Preparing the microSD card
+Only microSD or microSDHC cards can be used, and they must be formatted in FAT16 or FAT32. The file name is limited to 8 characters and the extension is limited to 3 characters.
 
 詳しくは [SDライブラリのリファレンス](https://www.arduino.cc/en/Reference/SD)を参照してください。
 
