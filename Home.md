@@ -1,5 +1,5 @@
 [日本語](https://github.com/kanta/STEP400_prototype/wiki/%E3%83%9B%E3%83%BC%E3%83%A0)
-### Overview
+## Overview
 Technical documents for STEP400.
 
 The current firmware is based on [Open Sound Control](http://opensoundcontrol.org/) protocol. [Arduino Zero](https://www.arduino.cc/en/Guide/ArduinoZero) and official [Ethernet library](https://www.arduino.cc/en/reference/ethernet) compatible.
@@ -10,7 +10,7 @@ As the entire document is being developed, many sections are not yet written or 
 
 I'm writing the Japanese version first and then translating it into English, but currently it's mostly in machine translation and not reviewed yet.
 
-### Index
+## Index
 * [[Tutorial]]
 * Settings
 * Functions
