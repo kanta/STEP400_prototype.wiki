@@ -21,3 +21,5 @@ At the top of the page, you can load a previous configuration file.
 Click the "Export" button at the bottom of the page to download the configuration. The file name is `config.txt`. Although the file format is JSON, the file extension is changed to `.txt` instead of `.json` because it can only contain three characters.
 
 Copy this file to the top level of the microSD card and insert it into STEP 400. Then boot or reset STEP400. The settings are only loaded at startup.
+
+Refer to [this spreadsheet](https://docs.google.com/spreadsheets/d/1EAUpzARE69ip6_LolZAv3crpmXGsESjCOz6EqVY1lUo/edit?usp=sharing) for a description of each parameters and the corresponding OSC messages.
