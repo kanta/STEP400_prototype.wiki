@@ -17,3 +17,5 @@ https://github.com/kanta/STEP400_prototype/tree/master/rev4/configTool
 設定はページ末尾の "Export" ボタンを押してダウンロードしてください。ファイル名は `config.txt`です。ファイル形式はJSONですが、拡張子が3文字までしか使えないため`.json`ではなく`.txt`になっています。
 
 このファイルをmicroSDカードの一番上の階層へコピーしたうえでSTEP400に差し込みます。この状態で起動、あるいはリセットしてください。設定は起動時にのみ読み込まれます。
+
+設定ツールの各項目の説明や、対応するOSCメッセージを調べるには[こちらの表](https://docs.google.com/spreadsheets/d/1EAUpzARE69ip6_LolZAv3crpmXGsESjCOz6EqVY1lUo/edit?usp=sharing)を参照してください。
