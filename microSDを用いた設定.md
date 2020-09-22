@@ -10,7 +10,10 @@ microSDカードを差し込まずに起動した場合は、ファームウェ�
 詳しくは [SDライブラリのリファレンス](https://www.arduino.cc/en/Reference/SD)を参照してください。
 
 ## 設定ツール (Config Tool)
-設定ファイルはHTMLとJavaScriptによって構成されています。こちらにあるファイルを使用してください。（現在パッケージを準備中です）
+設定ファイルはHTMLとJavaScriptによって構成されています。このURLからアクセスできます。
+http://ponoor.com/tools/step400-config/
+
+あるいはこちらにあるファイルをダウンロードして使用してください。（現在パッケージを準備中です）
 https://github.com/kanta/STEP400_prototype/tree/master/rev4/configTool
 
 ページの一番上で、過去に書きだした設定ファイルを読み込むことができます。
