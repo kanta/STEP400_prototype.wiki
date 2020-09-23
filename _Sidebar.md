@@ -8,7 +8,7 @@
   * [[Voltage control and current control]]
   * [[Speed profile]]
   * Homing and absolute position management
-  * [[Servo mode]]
+  * Servo mode
 * OSC command reference
   * [[System settings and utilities]]
   * [[Alarm settings]]
