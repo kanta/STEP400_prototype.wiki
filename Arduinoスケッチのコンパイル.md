@@ -18,7 +18,7 @@ CNMATの[OSC Library](https://github.com/CNMAT/OSC)をインストールしま�
 ## スケッチのコンパイル
 レポジトリのファイルは、Visual Studio のプラグイン ([VisualMicro](https://www.visualmicro.com/)) のファイルが一緒にアップされていますが、そのまま Arduino IDE から開くことができます。
 スケッチはこちらのファイルです。
-[https://github.com/kanta/STEP400_prototype/blob/master/rev4/STEP400_proto_r4_firmware/STEP400_proto_r4_firmware/STEP400_proto_r4_firmware.ino](https://github.com/kanta/STEP400_prototype/blob/master/rev4/STEP400_proto_r4_firmware/STEP400_proto_r4_firmware/STEP400_proto_r4_firmware.ino)
+https://github.com/kanta/STEP400_prototype/tree/master/rev4/STEP400_proto_r4_firmware/STEP400_proto_r4_firmware
 
 Arduino IDEでボード "Arduino Zero (Native USB port)" を選択し、コンパイルしてください。
 
