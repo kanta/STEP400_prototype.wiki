@@ -20,7 +20,7 @@ Next, install [Ponoor_PowerSTEP01_Library](https://github.com/ponoor/Ponoor_Powe
 ## Compiling a sketch
 The files in the repository are uploaded together with the Visual Studio plugin ([VisualMicro](https://www.visualmicro.com/)) files, but you can open them directly from the Arduino IDE.
 The sketch is here;
-[https://github.com/kanta/STEP400_prototype/blob/master/rev4/STEP400_proto_r4_firmware/STEP400_proto_r4_firmware/STEP400_proto_r4_firmware.ino](https://github.com/kanta/STEP400_prototype/blob/master/rev4/STEP400_proto_r4_firmware/STEP400_proto_r4_firmware/STEP400_proto_r4_firmware.ino)
+https://github.com/kanta/STEP400_prototype/tree/master/rev4/STEP400_proto_r4_firmware/STEP400_proto_r4_firmware
 
 In the Arduino IDE, select the board "Arduino Zero (Native USB port)" and compile it.
 
