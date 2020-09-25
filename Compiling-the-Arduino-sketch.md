@@ -24,6 +24,6 @@ The sketch is here;
 
 In the Arduino IDE, select the board "Arduino Zero (Native USB port)" and compile it.
 
-## Notes on writing
+## Notes for uploading the Arduino sketch
 - If you connect only USB to the board, you can write sketches, but the motor driver chip won't boot up. So you can't perform any operations that involve exchanging messages with the driver.
 - It seems to be a quirk of the Arduino Zero that it sometimes fails to write. In that case, try double-clicking the RESET switch and putting it in bootloader mode and trying again. In bootloader mode, the sketch won't boot and L will fade slowly. Also, you have to select a different serial port from the normal one.
