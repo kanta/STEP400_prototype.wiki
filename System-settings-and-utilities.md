@@ -203,7 +203,7 @@ Gets the STATUS of the motor driver (PowerSTEP01). The STATUS includes the statu
 | motorID | 1-4, 255 |  motor ID |
 | status | 0-65535(0xFFFF) | 16-bit STATUS register |
 
-Refer to "11.1.28 STATUS" in the data sheet for the information contained in the registers. Of these, the values of UVLO, UVLO_ADC, OCD, STEP_LOSS_A, STEP_LOSS_B, CMD_ERROR, SW_EVN, and TH_STATUS are latched and reset when the status registers are read out. Because the STEP400 constantly obtains status registers by firmware, these values are immediately reset. It is possible to set up these events to be reported separately, so please use those commands.
+Refer to "11.1.28 STATUS" in the data sheet for the information contained in the registers. Of these, the values of UVLO, UVLO_ADC, OCD, STEP_LOSS_A, STEP_LOSS_B, CMD_ERROR, SW_EVN, and TH_STATUS are latched and reset when STATUS registers are read out. Because the STEP400 constantly obtains STATUS by firmware, these values are immediately reset. It is possible to set up these events to be reported separately, so please use those commands.
 
 | Name of bits in STATUS | The corresponding configuration commands |
 | --- | --- |
