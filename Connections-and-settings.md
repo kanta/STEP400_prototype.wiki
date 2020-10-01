@@ -7,15 +7,16 @@ If you are going to get a power supply, it is better to choose one that can prov
 ![Power Supply](http://ponoor.com/manage/wp-content/uploads/2020/08/IMG_0167.jpg)
 
 ### Power supply terminals
-The terminal has four screw types: The two on the left are negative and the two on the right are positive. The screw diameter is M3. The core wire of the cable can be directly tightened, but special terminals can be used for a more secure connection.
+![Power Input Polarity](http://ponoor.com/data/img/STEP400/STEP400_powerin.jpg)The terminal has four screw types: The two on the left are negative and the two on the right are positive.
+
+The screw diameter is M3. You can tighten the conductor of the cable directly, but you can also use a dedicated terminal for a more secure connection.
 The following are examples of compatible terminals:
 
 - NICHIFU TMEX1.25-3N
-![Power Input Polarity](http://ponoor.com/data/img/STEP400/STEP400_powerin.jpg)
 
 ## Motor connection
 STEP400 can be used with bipolar stepper motors with a phase current of around 5A or less.
-Please refer to this page for examples of usable motors.
+We are currently preparing [a page](https://github.com/kanta/STEP400_prototype/wiki/Example-parameter-values-for-example-steppers) with a list of the motors we have tested and their parameters.
 
 ### Connecting terminals
 ![motor connector](http://kanta.but.jp/ponoor.com/data/img/STEP800/STEP800_motorcon_1.JPG)
@@ -76,8 +77,5 @@ The ID is set in binary digits. For more information on setting the DIP switches
 ### MAC address
 Individual MAC addresses are assigned to STEP400, but the initial values are as shown above. Please set the MAC before use.
 
-### SETUP switch
-We are going to make a feature where you can press this switch to reset or power up to enter setup mode, but the feature hasn't been completed yet. Therefore, currently pressing this button doesn't do anything! If you need to change the network settings, you will have to rewrite the firmware directly.
-
-### microSD card
-We are looking into ways to get the setup done via SD card but we haven't completed this feature yet either.
+### Initialize with a microSD card
+You can export the network settings and other initial values from the Configuration Tool, store them in a microSD card, and load them into STEP400. For details, see [[Setup with a microSD card]].
