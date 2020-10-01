@@ -6,7 +6,7 @@
   * [[Example parameter values for example steppers]]
 * [[Function description]]
   * [[Voltage control and current control]]
-  * [[Speed profile]]
+  * [[Speed profile and types of motor motion]]
   * Homing and absolute position management
   * Servo mode
 * OSC command reference
