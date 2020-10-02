@@ -7,12 +7,16 @@ STEP400 is compatible with Arduino Zero, so install "Arduino SAMD Boards (32-bit
 ### OSC library
 Install the [OSC Library](https://github.com/CNMAT/OSC) from CNMAT.
 In the Arduino IDE, go to "Manage Libraries" and install the library named "OSC". Note that the creators are listed as Adrian Freed and Yotam Mann, not as the organization name CNMAT.
+
 ![](http://ponoor.com/manage/wp-content/uploads/2020/09/OSC_library_manager.png)
 
 ### ArduinoJSON Libarary
 [ArduinoJSON](https://arduinojson.org/)
 
-You can install this library with a library maneger, as same as above.
+### Adafruit SleepyDog Arduino Library
+[Adafruit SleepyDog Arduino Library](https://github.com/adafruit/Adafruit_SleepyDog)
+
+You can install these two libraries from a library manager, as same as above.
 
 ### Ponoor_PowerSTEP01_Library
 Next, install [Ponoor_PowerSTEP01_Library](https://github.com/ponoor/Ponoor_PowerSTEP01_Library). You can't install this from the IDE, so please download the zip file from Github and install it in your Arduino's library folder.
