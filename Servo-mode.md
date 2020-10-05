@@ -1,44 +1,82 @@
 ### `/enableServoMode (int)motorID (bool)enable`
-- `motorID` : 1-4, 255
-- `enable` : 0-1
+#### Argument
+|Argument|Range|Description|
+|---|---|---|
+|motorID|1-4, 255|motor ID|
+|enable|0-1|1:Enable, 0:Disable|
 
-Timing: Always
+#### Executable timing
+Always
 
+#### Description
 Turns on/off the servo mode (position tracking mode). To avoid sudden movement, the current position at the moment of activation is set to the target position.
 
 It is not possible to send other motor control commands such as `/run` or `/goTo` while operating in this mode.
 
 ### `/setServoParam (int)motorID (float)kP (float)kI (float)kD`
-- `motorID` : 1-4, 255
-- `kP` : Proportional control gain
-- `kI` : Integral control gain
-- `kD` : Differential control gain
+#### Argument
+|Argument|Range|Description|
+|---|---|---|
+|motorID|1-4, 255|motor ID|
+|kP|0.0-|Proportional control gain|
+|kI|0.0-|Integral control gain|
+|kD|0.0-|Differential control gain|
 
-Timing: Always
+#### Executable timing
+Always
 
+#### Description
 Adjusts the PID control gain.
+
+#### Initial value
+|Argument|Initial value|
+|---|---|---|
+|kP|0.06|
+|kI|0|
+|kD|0|
+
 ### `/getServoParam (int)motorID`
-- `motorID` : 1-4, 255
+#### Argument
+|Argument|Range|Description|
+|---|---|---|
+|motorID|1-4, 255|motor ID|
 
-Timing: Always
+#### Executable timing
+Always
 
-Response:
-
+#### Response
 ```
 /servoParam (int)motorID (float)kP (float)kI (float)kD
 ```
 
+|Argument|Range|Description|
+|---|---|---|
+|motorID|1-4, 255|motor ID|
+|kP|0.0-|Proportional control gain|
+|kI|0.0-|Integral control gain|
+|kD|0.0-|Differential control gain|
+
 ### `/setTargetPosition (int)motorID (int)position`
-- `motorID` : 1-4, 255
-- `position` : -2,097,152 - 2,097,151
+#### Argument
+|Argument|Range|Description|
+|---|---|---|
+|motorID|1-4, 255|motor ID|
+|position|-2,097,152 - 2,097,151|target position|
 
-Timing: Always
+#### Executable timing
+Always
 
+#### Description
 Sets the target position in servo mode.
 
 ### `/setTargetPositionList (int)position1 (int)position2 (int)position3 (int)position4`
-- `position[1-4]` : -2,097,152 - 2,097,151
+#### Argument
+|Argument|Range|Description|
+|---|---|---|
+|position[1-4]|-2,097,152 - 2,097,151|target position|
 
-Timing: Always
+#### Executable timing
+Always
 
+#### Description
 Sets the target positions of the servo mode for all 4 axes at once.
