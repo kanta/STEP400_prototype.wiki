@@ -84,7 +84,7 @@ Always
 指定したモータのHOMEスイッチ端子の状態に変化があったら自動で下記のメッセージを送信します。
 
 ```
-/homeSw (int)motorID (bool)swState
+/homeSw (int)motorID (bool)swState (bool)direction
 ```
 
 |Argument|Range|Description|
@@ -92,10 +92,15 @@ Always
 |motorID|1-4, 255|motor ID|
 |swState|0-1|State|
 
-| swState | 状態 |
+| swState | State |
 | --- | --- |
 | 0 | Open, 反応していない状態 |
 | 1 | Closed, 反応している状態 | 
+
+| direction | Motor direction |
+| --- | --- |
+| 1 | Forward |
+| 0 | Reverse |
 
 ### `/setHomeSwMode (int)motorID (bool)SW_MODE`
 #### Argument
