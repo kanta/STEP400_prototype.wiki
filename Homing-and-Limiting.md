@@ -106,6 +106,9 @@ The following message is sent automatically when there is a change in the status
 | 1 | Forward |
 | 0 | Reverse |
 
+#### Initial value
+0 (Disabled)
+
 ### `/setHomeSwMode (int)motorID (bool)SW_MODE`
 #### Argument
 |Argument|Range|Description|
