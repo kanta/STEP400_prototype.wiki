@@ -28,13 +28,13 @@ STEP400 has the following homing commands inherited from the Motor Driver Chip P
 
 ### `/goUnitl`
 First, use this command to move toward the home sensor. The motor will decelerate to a stop when the home sensor reacts (if set up as such).
--> [`/goUntil`](https://github.com/kanta/STEP400_prototype/wiki/%E5%8E%9F%E7%82%B9%E5%BE%A9%E5%B8%B0#gountil-intmotorid-boolact-floatspeed)
+-> [`/goUntil`](https://github.com/kanta/STEP400_prototype/wiki/Homing-and-Limiting#gountil-intmotorid-boolact-floatspeed)
 
 ### `/releaseSw`
 The position where the motor stops is the home! However, strictly speaking, the `/goUnitl` command does not stop immediately, but decelerates to a stop, so it stops off from the point at where the sensor responds. This command moves slowly in the opposite direction from the current position and stops immediately when the sensor is no longer responsive.
--> [`/releaseSw`](https://github.com/kanta/STEP400_prototype/wiki/%E5%8E%9F%E7%82%B9%E5%BE%A9%E5%B8%B0#releasesw-intmotorid-boolact-booldir)
+-> [`/releaseSw`](https://github.com/kanta/STEP400_prototype/wiki/Homing-and-Limiting#releasesw-intmotorid-boolact-booldir)
 
-Both commands can be set to reset the current position to zero as soon as the sensor responds. -> [`/getHomeSwMode`](https://github.com/kanta/STEP400_prototype/wiki/%E5%8E%9F%E7%82%B9%E5%BE%A9%E5%B8%B0#sethomeswmode-intmotorid-boolsw_mode)
+Both commands can be set to reset the current position to zero as soon as the sensor responds. -> [`/setHomeSwMode`](https://github.com/kanta/STEP400_prototype/wiki/Homing-and-Limiting#sethomeswmode-intmotorid-boolsw_mode)
 
 See this video for an example of these commands and their operation. 
 [https://youtu.be/AydxbL6-a_g](https://youtu.be/AydxbL6-a_g)
@@ -77,4 +77,4 @@ The structure and sensor must be combined so that the sensor pin goes from HIGH 
 ## For rotary tables
 
 In the above picture, for example, the response position of the home sensor will be different between clockwise and counterclockwise by the size of the hole in the left rotary table. In STEP400, both HIGH to LOW and LOW to HIGH changes of the home sensor can be notified by an OSC message. This message also includes the rotation direction, so you can align the home position if you case it according to the rotation direction.
--> [`/enableHomeSwReport`](https://github.com/kanta/STEP400_prototype/wiki/%E5%8E%9F%E7%82%B9%E5%BE%A9%E5%B8%B0#enablehomeswreport-intmotorid-boolenable)
+-> [`/enableHomeSwReport`](https://github.com/kanta/STEP400_prototype/wiki/Homing-and-Limiting#enablehomeswreport-intmotorid-boolenable)
