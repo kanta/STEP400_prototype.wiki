@@ -39,7 +39,7 @@ Both commands can be set to reset the current position to zero as soon as the se
 See this video for an example of these commands and their operation. 
 [https://youtu.be/AydxbL6-a_g](https://youtu.be/AydxbL6-a_g)
 
-## Normal open and normal close
+## Normal open and Normal close
 ### electrical connection
 Let's consider "sensors react" a little more strictly.
 The pin assignments of HOME and LIMIT connectors are as follows.
@@ -53,7 +53,7 @@ Each sensor pin on HOME and LIMIT is pulled up with 3.3V.
 To connect the switch, connect the GND (#1) and the sensor terminal (#2). When the switch is pressed, it is connected to the GND pin and the voltage drops from 3.3V to 0V.
 When the voltage changes from HIGH level to LOW level (a.k.a. **Falling Edge**), it is judged that the sensor has responded.
 
-In the case of a sensor, taking [EE-SX671A] (http://www.ia.omron.com/product/item/2219/) as an example, the connection is as follows.
+In the case of a sensor, taking [EE-SX671A](http://www.ia.omron.com/product/item/2219/) as an example, the connection is as follows.
 
 ![EE-SX671A Diagram](http://ponoor.com/manage/wp-content/uploads/2020/10/ee-sx67.jpeg)
 
