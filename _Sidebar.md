@@ -7,7 +7,7 @@
 * [[Function description]]
   * [[Voltage control and current control]]
   * [[Speed profile and types of motor motion]]
-  * Homing and absolute position management
+  * [[Homing and absolute position management]]
   * Servo mode
 * OSC command reference
   * [[System settings and utilities]]
