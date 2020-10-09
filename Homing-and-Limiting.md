@@ -1,21 +1,21 @@
 ### `/goUntil (int)motorID (bool)ACT (float)speed`
 #### Argument
-|Argument|Range|Description|
+| Argument | Range | Description |
 |---|---|---|
 |motorID|1-4, 255|motor ID|
-|ACT|0-1||
+|ACT|0-1| Refer to the table below |
 |speed|-15625 - 15625 [step/s]||
 
-| ACT | Processing |
+| ACT | Description |
 | --- | --- |
 | 0 | Reset the ABS_POS register |
-| 1 | Copy the contents of the ASB_POS register to the MARK register |
+| 1 | Copy the value of the ASB_POS register to the MARK register |
 
 #### Executable timing
 Always
 
 #### Description
-When the actuator rotates at the specified speed and the HOME switch terminal is closed, processing is performed in accordance with the ACT value.
+Produce a motion at specified speed and direction. When the HOME switch turn-on event occurs (the HOME switch terminal is closed), process ABS_POS according to the ACT value.
 Then softStop, but if the SW_MODE is set to 0 in the `/setSwMode` command, it will be a hardStop instead of a softStop. This command will keep the BUSY state until the motor stops.
 
 ### `/releaseSw (int)motorID (bool)ACT (bool)DIR`
@@ -23,8 +23,13 @@ Then softStop, but if the SW_MODE is set to 0 in the `/setSwMode` command, it wi
 |Argument|Range|Description|
 |---|---|---|
 |motorID|1-4, 255|motor ID|
-|ACT|0-1||
-|DIR|0-1||
+|ACT|0-1| Refer to the table below |
+|DIR|0-1| Refer to the table below |
+
+| ACT | Description |
+| --- | --- |
+| 0 | Reset the ABS_POS register |
+| 1 | Copy the value of the ASB_POS register to the MARK register |
 
 | DIR | Motor direction |
 | --- | --- |
@@ -35,7 +40,7 @@ Then softStop, but if the SW_MODE is set to 0 in the `/setSwMode` command, it wi
 Always
 
 #### Description
-When the actuator rotates at minimum speed (5[step/s] by default) in the specified direction and the HOME switch pin becomes open, it will perform processing according to the value of ACT. Then, it will be a hardStop.
+Produce a motion at minimum speed (5[step/s] by default) in the specified direction until the HOME switch pin becomes open. Then it will perform processing according to the value of ACT. Also cause a hardStop.
 
 ### `/getHomeSw (int)motorID`
 #### Argument
@@ -47,7 +52,7 @@ When the actuator rotates at minimum speed (5[step/s] by default) in the specifi
 Always
 
 #### Description
-Gets the status of the HOME switch.
+Gets the status of the HOME switch, closed or opened.
 
 #### Response
 ```
@@ -81,8 +86,7 @@ Gets the status of the HOME switch.
 Always
 
 #### Description
-指定したモータのHOMEスイッチ端子の状態に変化があったら自動で下記のメッセージを送信します。
-
+The following message is sent automatically when there is a change in the status of the HOME switch terminal of the specified motor.
 ```
 /homeSw (int)motorID (bool)swState (bool)direction
 ```
@@ -94,8 +98,8 @@ Always
 
 | swState | State |
 | --- | --- |
-| 0 | Open, 反応していない状態 |
-| 1 | Closed, 反応している状態 | 
+| 0 | Open, Unresponsive state. |
+| 1 | Closed, Reactive state. | 
 
 | direction | Motor direction |
 | --- | --- |
@@ -111,16 +115,16 @@ Always
 
 | SW_MODE | Switch mode |
 | --- | --- |
-| 0 | HardStop interrupt （即時停止する）|
-| 1 | User disposal （停止しない）|
-
-初期状態では1のUser disposalになっています。
+| 0 | HardStop interrupt (stop immediately) |
+| 1 | User disposal (not stop) |
 
 #### Executable timing
-HiZ状態
+HiZ state
 
 #### Description
-HOMEスイッチ端子に入力があった際に即時停止するかどうか(Switch mode)を指定します。
+Specifies a switch mode, whether to stop immediately when the HOME switch react (falling edge).
+#### Initial value
+1 (User disposal)
 
 ### `/getHomeSwMode (int)motorID`
 #### Argument
@@ -132,7 +136,7 @@ HOMEスイッチ端子に入力があった際に即時停止するかどうか(
 Always
 
 #### Description
-上記のSwitch modeを取得します。
+Get the Switch mode which described above.
 
 #### Response
 ``` 
@@ -151,10 +155,10 @@ Always
 |motorID|1-4, 255|motor ID|
 
 #### Executable timing 
-BUSY解除時
+When the motor is not BUSY
 
 #### Description
-HOME位置までスピードプロファイルに従って移動します。
+Produces a motion to the HOME position (zero position) following with the speed profile.
 
 ### `/goMark (int)motorID`
 #### Argument
@@ -163,23 +167,23 @@ HOME位置までスピードプロファイルに従って移動します。
 |motorID|1-4, 255|motor ID|
 
 #### Executable timing
-BUSY解除時
+When the motor is not BUSY
 
 #### Description
-MARK位置までスピードプロファイルに従って移動します。
+Produces a motion to the MARK position following with the speed profile.
 
-### `/setMark (int)motorID (int)mark`
+### `/setMark (int)motorID (int)MARK`
 #### Argument
 |Argument|Range|Description|
 |---|---|---|
 |motorID|1-4, 255|motor ID|
-|mark|||
+|MARK|||
 
 #### Executable timing
 Always
 
 #### Description
-markを任意の位置に設定します。
+Set the MARK register as a specified position.
 
 ### `/getMark (int)motorID`
 #### Argument
@@ -188,17 +192,17 @@ markを任意の位置に設定します。
 |motorID|1-4, 255|motor ID|
 
 #### Executable timing
-常時
+Always
 
 #### Description
-MARKの位置を取得します。
+Get the MARK position.
 
 #### Response
 ```
-/mark (int)motorID (int)mark
+/mark (int)motorID (int)MARK
 ```
 
 |Argument|Range|Description|
 |---|---|---|
 |motorID|1-4, 255|motor ID|
-|mark|||
+|MARK|| Position of the MARK |
