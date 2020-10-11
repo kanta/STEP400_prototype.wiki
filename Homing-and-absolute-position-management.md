@@ -68,7 +68,7 @@ This is the part you need to consider carefully before shopping for a sensor.
 
 ![Dark on or Light on](http://ponoor.com/manage/wp-content/uploads/2020/10/sensor_dark_light.png)
 
-In the left case, the light enters the sensor at the home position, but in the right case, the light is blocked at the home position.
+In the case of the left picture, the light enters the sensor at the home position, but in the picture on the right, the light is blocked at the home position.
 
 There are two types of sensors, one that turns on when light enters and one that turns on when light is interrupted. In the case of the above Omron sensor, the action is toggled by shorting out the "L" terminal and the "+" terminal.
 
