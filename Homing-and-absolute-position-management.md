@@ -31,7 +31,7 @@ First, use this command to move towards the home sensor. The motor will stop wit
 -> [`/goUntil`](https://github.com/kanta/STEP400_prototype/wiki/Homing-and-Limiting#gountil-intmotorid-boolact-floatspeed)
 
 ### `/releaseSw`
-The position at which the motor stops is the home! However, strictly speaking, the `/goUnitl` command does not stop immediately, but stop after deceleration completed, so it stops off from the point at which the sensor responds. This command moves slowly in the opposite direction from the current position and stops immediately when the sensor is no longer responsive.
+The position at which the motor stops is the home! However, strictly speaking, the `/goUnitl` command does not stop immediately, but stop after deceleration is completed, so it stops off from the point at which the sensor responds. This command moves slowly in the opposite direction from the current position and stops immediately when the sensor is no longer responsive.
 -> [`/releaseSw`](https://github.com/kanta/STEP400_prototype/wiki/Homing-and-Limiting#releasesw-intmotorid-boolact-booldir)
 
 Both commands can be set to reset the current position to zero as soon as the sensor responds. -> [`/setHomeSwMode`](https://github.com/kanta/STEP400_prototype/wiki/Homing-and-Limiting#sethomeswmode-intmotorid-boolsw_mode)
