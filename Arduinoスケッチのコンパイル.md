@@ -5,23 +5,17 @@ STEP400はArduino Zero互換です。Arduino IDEのBoard Manegerから、"Arduin
 
 
 ## ライブラリのインストール
-### OSC library
+### インストールするライブラリ
+以下のライブラリをArduino IDEの「ライブラリを管理...」よりインストールします。ライブラリをインストールする詳しい手順は[こちら](https://www.arduino.cc/en/guide/libraries)を参照してください。
+- [OSC Library](https://github.com/CNMAT/OSC)
+- [ArduinoJSON](https://arduinojson.org/)
+- [Adafruit SleepyDog Arduino Library](https://github.com/adafruit/Adafruit_SleepyDog)
+- [Ponoor PowerSTEP01 Library](https://github.com/ponoor/Ponoor_PowerSTEP01_Library)
+
+### OSC libraryの注意点
 CNMATの[OSC Library](https://github.com/CNMAT/OSC)をインストールします。Arduino IDEの「ライブラリを管理」から "OSC" という名称のライブラリをインストールしてください。製作者が組織名のCNMATではなく、Adrian Freed, Yotam Mann という個人名で表示されていますのでご注意ください。
 
 ![](http://ponoor.com/manage/wp-content/uploads/2020/09/OSC_library_manager.png)
-
-### ArduinoJSON
-[ArduinoJSON](https://arduinojson.org/)
-
-上記のライブラリマネジャから "ArduinoJSON"を選択してインストールしてください。
-
-### Adafruit SleepyDog Arduino Library
-[Adafruit SleepyDog Arduino Library](https://github.com/adafruit/Adafruit_SleepyDog)
-
-こちらもライブラリマネジャからインストールできます。
-
-### Ponoor_PowerSTEP01_Library
-次に[Ponoor_PowerSTEP01_Library](https://github.com/ponoor/Ponoor_PowerSTEP01_Library)をインストールします。こちらはIDEからインストールできませんので、Githubからzipファイルを落として、Arduinoのライブラリフォルダにインストールしてください。
 
 ## スケッチのコンパイル
 レポジトリのファイルは、Visual Studio のプラグイン ([VisualMicro](https://www.visualmicro.com/)) のファイルが一緒にアップされていますが、そのまま Arduino IDE から開くことができます。
