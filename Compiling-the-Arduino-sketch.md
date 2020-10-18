@@ -12,8 +12,8 @@ Install the following libraries from the library manager in the Arduino IDE. You
 - [Adafruit SleepyDog Arduino Library](https://github.com/adafruit/Adafruit_SleepyDog)
 - [Ponoor PowerSTEP01 Library](https://github.com/ponoor/Ponoor_PowerSTEP01_Library)
 
-### OSC library
-Install the [OSC Library](https://github.com/CNMAT/OSC) from CNMAT.
+### Note for the OSC library
+There are many libraries to support OSC. Use the [OSC Library](https://github.com/CNMAT/OSC) from CNMAT.
 In the Arduino IDE, go to "Manage Libraries" and install the library named "OSC". Note that the creators are listed as Adrian Freed and Yotam Mann, not as the organization name CNMAT.
 
 ![](http://ponoor.com/manage/wp-content/uploads/2020/09/OSC_library_manager.png)
