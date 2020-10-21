@@ -6,7 +6,7 @@ We are currently testing the following motors:
 ### MERCURY MOTOR
 | MPN | Size | Resistance | Inductance | Phase Current | Voltage | Holding Torque |
 | --- | --- | --- | --- | --- | --- | --- |
-| SM-42BYG011-25 | NEMA17 | 34ohm | 46mH | 0.33A | 12V | 0.23Nm |
+| [SM-42BYG011-25](https://github.com/kanta/STEP400_prototype/wiki/Parameters_SM_42BYG011_25) | NEMA17 | 34ohm | 46mH | 0.33A | 12V | 0.23Nm |
 | ST-42BYH1004-5013 | NEMA17 | 5.0ohm | 11.5mH | 1.0A | 5V | 4.4Kgf.cm |
 | ST-42BYH1684-1612 | NEMA17 | 1.65ohm | 4.1mh | 1.68A | 2.8V | 4.4Kgf.cm |
 | ST-57BYG076-0604 | NEMA23 | 20ohm | 55mH | 0.6A | 12V | 13Kgf.cm |
