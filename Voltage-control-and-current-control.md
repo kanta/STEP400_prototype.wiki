@@ -33,6 +33,6 @@ https://github.com/kanta/STEP400_prototype/wiki/Example-parameter-values-for-exa
 In current mode, the TVAL registers are used to set the target current value, which can be set up to 5 A in increments of 78 mA in STEP400. You still need a high voltage power supply to deliver the target current when you're spinning at high speed. 
 Though the PowerSTEP01's original capability is controllable up to 10A, the STEP400 has an upper limit of 5A due to the current sensing resistor's power rating limitation. At 5A phase current, the torque is quite strong, and the tiniest mistake can lead to great danger. In these situations it is better to use industrial drivers.
 
-## Notes on mode switching
+## Notes on switching modes
 To switch between voltage control and current control, the motor must be in a high impedance (High Z)state. In addition, since the microstepping mode can only be used up to 1/16 in current control, it will switch to 1/16 if the value is lower than that. When the microstepping mode is switched, the coordinate system is also changed.
 
