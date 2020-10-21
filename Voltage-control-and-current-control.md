@@ -19,7 +19,7 @@ Next, the motor is switched to constant current control (hereinafter referred to
 
 
 ## KVAL and TVAL
-**KVAL** controls the voltage in the case of voltage control, and **TVAL** controls the current in the case of current control. Although they are physically the same register inside the driver, the firmware keeps them as separate values and rewrites them when switching modes to avoid unintended values.
+**KVAL** registers controls the voltage in the case of voltage control, and **TVAL** registers controls the current in the case of current control. Although they are physically the same registers inside the driver, the firmware keeps them as separate values and rewrites them when switching modes to avoid unintended values.
 
 
 ## Voltage mode setting
