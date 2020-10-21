@@ -34,5 +34,7 @@ In current mode, the TVAL registers are used to set the target current value, wh
 Though the PowerSTEP01's original capability is controllable up to 10A, the STEP400 has an upper limit of 5A due to the current sensing resistor's power rating limitation. At 5A phase current, the torque is quite strong, and the tiniest mistake can lead to great danger. In these situations it is better to use industrial drivers.
 
 ## Notes on switching modes
-To switch between voltage control and current control, the motor must be in a high impedance (High Z)state. In addition, since the microstepping mode can only be used up to 1/16 in current control, it will switch to 1/16 if the value is lower than that. When the microstepping mode is switched, the coordinate system is also changed.
+To switch between voltage control and current control, the motor must be in a high impedance (High Z)state.
+
+In addition, the microstepping is limited to minimum 1/16 in current mode. Any lower value of 1/16 will work as 1/16. 
 
