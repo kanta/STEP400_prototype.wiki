@@ -19,9 +19,9 @@ To simplify this tutorial, we will assume that the PC and the board are connecte
 
 ### Stepper motor
 The stepper motor that can be used with STEP400 is a "bipolar" type. The power supply capacity and various settings will vary depending on what motor is used. An example of an easily available motor is MERCURY MOTOR's SM-42BYG011-25. For example, it can be purchased at the following sources.
+- [Sparkfun](https://www.sparkfun.com/products/9238)
 - [Strawberry Linux](http://strawberry-linux.com/catalog/items?code=12026)
 - [秋月電子通商](https://akizukidenshi.com/catalog/g/gP-05372/)
-- [Sparkfun](https://www.sparkfun.com/products/9238)
 
 ![](http://ponoor.com/manage/wp-content/uploads/2020/10/09238-01.jpg)
 
@@ -58,7 +58,7 @@ Now you can turn on the power. On the backside of STP400, there are several pins
 ### PC side
 Set the static IP to the Ethernet port that STEP400 is connected to. Set it as follows:
 
-| item | assign value |
+| Item | Assign value |
 | ---- | ---- |
 | IP address| 10.0.0.10 |
 | Subnet mask | 255.255.255.0 |
