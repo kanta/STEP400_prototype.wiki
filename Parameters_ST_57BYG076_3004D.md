@@ -1,4 +1,4 @@
-# MERCURY MOTOR / ST_57BYG076_3004D
+# MERCURY MOTOR / ST-57BYG076-3004D
 ![ST_57BYG076_3004D](http://strawberry-linux.com/images/st-57byg076.jpg)
 
 ## Where to get
