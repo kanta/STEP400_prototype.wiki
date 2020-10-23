@@ -15,16 +15,16 @@
 | Ke [V/Hz] |  | 0.08 |
 
 ## Example parameter values
-| Parameter | 24V | 48V |
+| Parameter | 24V HEX | 24V DEC | 48V HEX | 48V DEC |
 | --- | --- | --- |
-| KVAL_HOLD | 2 | 1 |
-| KVAL_RUN | 5B | 2D |
-| KVAL_ACC | 5B | 2D |
-| KVAL_DEC | 5B | 2D |
-| INT_SPEED | 14DC | 14DC |
-| ST_SLP | 37 | 1B |
-| FN_SLP_ACC | 7F | 40 |
-| FN_SLP_DEC | 7F | 40 |
+| KVAL_HOLD | 2 | 2 | 1 | 1 |
+| KVAL_RUN | 5B | 91 | 2D | 45 |
+| KVAL_ACC | 5B | 91 | 2D | 45 |
+| KVAL_DEC | 5B | 91 | 2D | 45 |
+| INT_SPEED | 14DC | 5340 | 14DC | 5340 |
+| ST_SLP | 37 | 55 | 1B | 27 |
+| FN_SLP_ACC | 7F | 127 | 40 | 64 |
+| FN_SLP_DEC | 7F | 127 | 40 | 64 |
 
 Config file(24V) : [config.txt]()
 
