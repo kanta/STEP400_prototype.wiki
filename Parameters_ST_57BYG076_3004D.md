@@ -16,7 +16,7 @@
 
 ## Example parameter values
 | Parameter | 24V HEX | 24V DEC | 48V HEX | 48V DEC |
-| --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | KVAL_HOLD | 2 | 2 | 1 | 1 |
 | KVAL_RUN | 5B | 91 | 2D | 45 |
 | KVAL_ACC | 5B | 91 | 2D | 45 |
