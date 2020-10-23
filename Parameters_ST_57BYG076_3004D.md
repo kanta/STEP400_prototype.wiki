@@ -26,6 +26,6 @@
 | FN_SLP_ACC | 7F | 127 | 40 | 64 |
 | FN_SLP_DEC | 7F | 127 | 40 | 64 |
 
-Config file(24V) : [config.txt]()
+Config file(24V) : [config.txt](https://github.com/kanta/STEP400_prototype/blob/master/rev4/configTool/sample-setups/ST-57BYG076-3004D_24V/config.txt)
 
-Config file(48V) : [config.txt]()
+Config file(48V) : [config.txt](https://github.com/kanta/STEP400_prototype/blob/master/rev4/configTool/sample-setups/ST-57BYG076-3004D_48V/config.txt)
