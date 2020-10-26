@@ -2,6 +2,8 @@
 * [[home]]
 * [[Tutorial]]
 * [[Connections and settings]]
+  * Power supply and Motor
+  * Sensor and Switch
   * [[Setup with a microSD card]]
   * [[Example parameter values for example steppers]]
 * [[Function description]]
