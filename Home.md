@@ -12,23 +12,26 @@ I'm writing the Japanese version first and then translating it into English, but
 
 ## Index
 * [[Tutorial]]
-* Settings
-* Functions
-  * Voltage mode and current mode
-  * Speed profile and type of motor motions
-  * Homing and absolute position management
+* [[Connections and settings]]
+  * Power supply and Motor
+  * Sensor and Switch
+  * [[Setup with a microSD card]]
+  * [[Example parameter values for example steppers]]
+* [[Function description]]
+  * [[Voltage control and current control]]
+  * [[Speed profile and types of motor motion]]
+  * [[Homing and absolute position management]]
   * Servo mode
 * OSC command reference
-  * System settings
-  * Motor driver settings
-  * Alarm settings
-  * Speed profile
-  * KVAL and TVAL
-  * Homing and Limiting
-  * Absolute position management
-  * Motor control
-  * Stop and HiZ
-  * Servo mode
+  * [[System settings and utilities]]
+  * [[Alarm settings]]
+  * [[Speed profile]]
+  * [[KVAL and TVAL]]
+  * [[Homing and Limiting]]
+  * [[Absolute position management]]
+  * [[Motor control]]
+  * [[Stop and HiZ]]
+  * [[Servo mode]]
 * Technical information
-  * Hardware
-  * Compile the Arduino sketch
+  * [[Hardware]]
+  * [[Compiling the Arduino sketch]]
