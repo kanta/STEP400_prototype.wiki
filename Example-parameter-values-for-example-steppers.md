@@ -17,4 +17,5 @@ We are currently testing the following motors:
 | --- | --- | --- | --- | --- | --- | --- |
 | PKP213D05 | 20x20mm | 8.5ohm | 4.1mH | 0.5A | 4.25V | 0.02Nm |
 | PKP243D23 | NEMA17 | 0.78ohm | 1.4mH | 2.3A | 1.8V | 0.35Nm |
+| PKP246D23 | NEMA17 | 1.4ohm | 3.3mH | 2.3A | 3.2V | 0.99Nm |
 
