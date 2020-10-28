@@ -13,27 +13,27 @@ Contribution of [@loveandsheep](https://github.com/loveandsheep)
 
 ## Connection
 ### Network
-First of all, connect the PC and STEP400 with a Ethernet cable, if the PC does not have an Ethernet port, you will need to use a USB-Ethernet converter.
+First of all, connect the PC and STEP400 with a Ethernet cable. If the PC does not have an Ethernet port, you will need to use a USB-Ethernet converter.
 
 To simplify this tutorial, we will assume that the PC and the board are connected 1:1 to a LAN. You can of course also go through a network switch instead.
 
 ### Stepper motor
-The stepper motor that can be used with STEP400 is a "bipolar" type. The power supply capacity and various settings will vary depending on what motor is used. An example of an easily available motor is MERCURY MOTOR's SM-42BYG011-25. For example, it can be purchased at the following sources.
+The type of stepper motor that can be used with STEP400 is a "bipolar" one. Power supply capacity and settings will vary depending on what motor is used. A good example of easily available motor is MERCURY MOTOR's SM-42BYG011-25. It can be purchased at the following sources, among others:
 - [Sparkfun](https://www.sparkfun.com/products/9238)
 - [Strawberry Linux](http://strawberry-linux.com/catalog/items?code=12026)
 - [秋月電子通商](https://akizukidenshi.com/catalog/g/gP-05372/)
 
 ![](http://ponoor.com/manage/wp-content/uploads/2020/10/09238-01.jpg)
 
-In the following, we will use this motor as an example for specific setting values.
+Here, we will use this motor as an example for specific setting values.
 Click [here](https://github.com/kanta/STEP400_prototype/wiki/Connections-and-settings) for information about how to connect the board to a motor and to a power supply.
 
 ### Power supply
-The STEP400's power connector is designed to connect a large-capacity power supply, but when you are running a small motor, it is convenient to connect an AC adapter using the conversion connector shown in the picture below. This connector is available at electronic parts stores or Amazon. If you want to run a single motor in the example above, the AC adapter's capacity of 24V1A is sufficient.
+The STEP400's power connector is designed to connect to a large-capacity power supply, but when you are running a small motor, it is convenient to connect to an AC adapter using the conversion connector shown in the picture below. This connector is available at electronic parts stores or Amazon. If you want to run a single motor in the example above, the AC adapter's capacity of 24V1A is sufficient.
 
 ![](http://ponoor.com/manage/wp-content/uploads/2020/10/dc-connector.png)
 
-In the photo, the terminals are crimped at both ends, but they can also be used with both ends stripped and just soldered.
+In this photo, the terminals are crimped at both ends, but they can also be used with both ends stripped and just soldered.
 
 You can turn on the power after the DIP switches described below have been set.
 
@@ -42,7 +42,7 @@ You can turn on the power after the DIP switches described below have been set.
 You have the possibility to change your network settings using the [Configuration Tool](http://ponoor.com/tools/step400-config/)  (HTML+JavaScript) to generate a configuration file, which can then be written onto a microSD card. In this tutorial however, we will use the default settings, so you can just leave the microSD slot empty.
 
 ### Board side
-The DIP switch on the board must be set to 1. That is, only the digit 1 is ON, and all other digits are OFF. In this state, the board has the following network settings.
+The DIP switch on the board must be set to 1. That is, only the digit 1 is ON, and all other digits are OFF. In this state, the board has the following network settings:
 
 | item | assigned value |
 | ---- | ---- |
@@ -53,7 +53,7 @@ The DIP switch on the board must be set to 1. That is, only the digit 1 is ON, a
 
 <img src="http://ponoor.com/manage/wp-content/uploads/2020/10/IMG_0704.jpg" width="600" />
 
-Now you can turn on the power. On the backside of STP400, there are several pins where the power supply voltage is applied, so either attach spacers to the holes on the board or place the board on a non-conductive material.
+Now you can turn on the power. On the backside of STEP400, there are several pins where the power supply voltage is applied, so either attach spacers to the holes on the board or place the board on a non-conductive material.
 
 ### PC side
 Set the static IP to the Ethernet port that STEP400 is connected to. Set it as follows:
@@ -63,7 +63,7 @@ Set the static IP to the Ethernet port that STEP400 is connected to. Set it as f
 | IP address| 10.0.0.10 |
 | Subnet mask | 255.255.255.0 |
 
-Usually you can leave empty for rest of items, like Gateway or DNS. How to set up a static IP depends on the operating system.
+Usually you can leave the rest of the items empty, like Gateway or DNS. How to set up a static IP depends on the operating system.
 
 Provided that you don’t encounter problems with these settings, you should be able to check the connection with commands such as `ping 10.0.0.101` from a Terminal on a Mac, or Command Prompt on a Windows computer. 
 
@@ -85,7 +85,7 @@ Now we're ready to exchange messages.
 ## Get the motor running
 Let's send a command to run the motor. `/run (int)motorID (float)speed` command causes the motor to rotate at the specified speed.
 
-`motorID` specifies which motor to run (the number is printed on the STEP400 board). If you set the ID to `255`, you can send the command to all motors. Possible ID values are 1,2,3,4, and 255.
+`motorID` specifies which motor to run (the number is printed on the STEP400 board). If you set the ID to `255`, you can send the command to all motors. Possible ID values are 1, 2, 3, 4, and 255.
 
 `speed` specifies the speed and the direction of the motor. The range you can specify goes from -15625.0 to 15625.0 step/s. If you're using a motor with 200 steps per revolution, you can specify `200.0` to make one revolution per second. If you specify a negative value, it will simply go backwards. For example, to make one revolution in one second for a motor connected to connector number 1, the OSC message would look like this:
 
