@@ -13,9 +13,9 @@ Here is a video about:
 
 [https://youtu.be/ydPHQfc22kQ](https://youtu.be/ydPHQfc22kQ)
 
-First, the motor is run under constant voltage control (hereinafter referred to as “voltage mode”). After around 800step/sec, the motor cannot run properly and starts to vibrate, then it stalls at about 1,400step/sec and stops completely. The motor runs quietly until the vibration starts, but in this video, a microphone is attached to the motor so that we can capture the smallest noise.
+First, the motor is run under constant voltage control (hereinafter referred to as “**voltage mode**”). After around 800step/sec, the motor cannot run properly and starts to vibrate, then it stalls at about 1,400step/sec and stops completely. The motor runs quietly until the vibration starts, but in this video, a microphone is attached to the motor so that we can capture the smallest noise.
 
-Next, the motor is switched to constant current control (hereinafter referred to as "current mode"). It is noisy, but it can rotate up to high speed. In this setting, we were able to achieve more than 11,000 steps/sec.
+Next, the motor is switched to constant current control (hereinafter referred to as "**current mode**"). It is noisy, but it can rotate up to high speed. In this setting, we were able to achieve more than 11,000 steps/sec.
 
 
 ## KVAL and TVAL
