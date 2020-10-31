@@ -4,6 +4,7 @@
 * [[Connections and settings]]
   * Power supply and Motor
   * Sensor and Switch
+  * Network and DIP switch
   * [[Setup with a microSD card]]
   * [[Example parameter values for example steppers]]
 * [[Function description]]
@@ -29,7 +30,7 @@
 ## 日本語
 * [[ホーム]]
 * [[チュートリアル]]
-* [[接続と設定]]
+* 接続と設定
   * [[電源とモータの選定]]
   * [[センサとスイッチの接続]]
   * [[ネットワークとDIPスイッチの設定]]
