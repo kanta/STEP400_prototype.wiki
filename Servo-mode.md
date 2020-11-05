@@ -30,7 +30,7 @@ Adjusts the PID control gain.
 
 #### Initial value
 |Argument|Initial value|
-|---|---|---|
+|---|---|
 |kP|0.06|
 |kI|0|
 |kD|0|
